@@ -1,0 +1,77 @@
+prop,series,D_in,Re075_mean_over_rpm
+apce_10x5,Thin Electric,10.0,52411
+apce_10x7,Thin Electric,10.0,48265
+apce_11x10,Thin Electric,11.0,49243
+apce_11x5.5,Thin Electric,11.0,54097
+apce_11x7,Thin Electric,11.0,53654
+apce_11x8,Thin Electric,11.0,50915
+apce_11x8.5,Thin Electric,11.0,52117
+apce_12x10,Thin Electric,12.0,61076
+apce_12x6,Thin Electric,12.0,61604
+apce_12x8,Thin Electric,12.0,61389
+apce_13x10,Thin Electric,13.0,68441
+apce_13x65,Thin Electric,13.0,68706
+apce_13x8,Thin Electric,13.0,68530
+apce_14x10,Thin Electric,14.0,65594
+apce_14x12,Thin Electric,14.0,44292
+apce_14x7,Thin Electric,14.0,75913
+apce_14x85,Thin Electric,14.0,75342
+apce_16x10,Thin Electric,16.0,86902
+apce_16x12,Thin Electric,16.0,80425
+apce_16x8,Thin Electric,16.0,92831
+apce_17x12,Thin Electric,17.0,61857
+apce_18x10,Thin Electric,18.0,95110
+apce_18x12,Thin Electric,18.0,94884
+apce_18x8,Thin Electric,18.0,102244
+apce_19x12,Thin Electric,19.0,69873
+apce_20x10,Thin Electric,20.0,99335
+apce_21x13,Thin Electric,21.0,99159
+apce_8x4,Thin Electric,8.0,42793
+apce_8x6,Thin Electric,8.0,39061
+apce_8x8,Thin Electric,8.0,37273
+apce_9x4.5,Thin Electric,9.0,49504
+apce_9x6,Thin Electric,9.0,47186
+apce_9x7.5,Thin Electric,9.0,42105
+apce_9x9,Thin Electric,9.0,40760
+apcsf_10x4.7,Slow Flyer,10.0,76382
+apcsf_10x7,Slow Flyer,10.0,70745
+apcsf_11x3.8,Slow Flyer,11.0,90555
+apcsf_11x4.7,Slow Flyer,11.0,80105
+apcsf_11x7,Slow Flyer,11.0,79120
+apcsf_8x3.8,Slow Flyer,8.0,55082
+apcsf_8x6,Slow Flyer,8.0,49655
+apcsf_9x3.8,Slow Flyer,9.0,64117
+apcsf_9x4.7,Slow Flyer,9.0,66754
+apcsf_9x6,Slow Flyer,9.0,61676
+apcsf_9x7.5,Slow Flyer,9.0,52252
+apcsp_10x10,Sport,10.0,43952
+apcsp_10x3,Sport,10.0,59497
+apcsp_10x4,Sport,10.0,60598
+apcsp_10x5,Sport,10.0,55789
+apcsp_10x6,Sport,10.0,56768
+apcsp_10x7,Sport,10.0,53466
+apcsp_10x8,Sport,10.0,53391
+apcsp_10x9,Sport,10.0,44989
+apcsp_11x3,Sport,11.0,68503
+apcsp_11x4,Sport,11.0,63757
+apcsp_11x5,Sport,11.0,61726
+apcsp_11x6,Sport,11.0,61238
+apcsp_11x7,Sport,11.0,58808
+apcsp_11x8,Sport,11.0,58568
+apcsp_11x9,Sport,11.0,57750
+apcsp_14x13,Sport,14.0,60928
+apcsp_4.2x2,Sport,4.2,20756
+apcsp_7x6,Sport,7.0,29342
+apcsp_7x9,Sport,7.0,27731
+apcsp_8x10,Sport,8.0,33676
+apcsp_8x4,Sport,8.0,37636
+apcsp_8x5,Sport,8.0,37097
+apcsp_8x6,Sport,8.0,36542
+apcsp_8x7,Sport,8.0,36059
+apcsp_8x8,Sport,8.0,33283
+apcsp_8x9,Sport,8.0,32338
+apcsp_9x10,Sport,9.0,40487
+apcsp_9x6,Sport,9.0,42182
+apcsp_9x7,Sport,9.0,47492
+apcsp_9x8,Sport,9.0,41813
+apcsp_9x9,Sport,9.0,40245

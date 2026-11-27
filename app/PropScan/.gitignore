@@ -1,0 +1,6 @@
+build/
+build-icon-ios/
+# objcap 编译产物
+tools/objcap/objcap
+# 第三方编译产物（tools/build_opencv.sh 生成，OpenCV 静态库与头文件），不进 git
+vendor/

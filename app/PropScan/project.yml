@@ -1,0 +1,146 @@
+name: PropScan
+options:
+  bundleIdPrefix: com.andy
+  deploymentTarget:
+    iOS: "26.0"
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: ""
+    # 2026-09-25：OpenCV 静态库（vendor/opencv2.xcframework）的模拟器切片只有 arm64（tools/build_opencv.sh），
+    # 所以模拟器构建不编 x86_64（这台 Mac 是 Apple 芯片，用不到 Intel 模拟器）
+    EXCLUDED_ARCHS[sdk=iphonesimulator*]: x86_64
+
+targets:
+  # 两端共用：SessionMeta、FrameHeader、流帧编码/解析、会话文件夹读写、深度图转换/统计/伪彩。
+  # 只依赖 Foundation 与 CoreGraphics。
+  # Core/Sources/Recon/（2026-09-25 加）：重解步骤 5、6 的 Swift 版，用 Metal（kernels_sampling.metal 编进本框架的 default.metallib）、
+  # simd 与 Foundation；这一批还没有接进 App 的界面与实时接收。
+  # Core/Sources/Board/（2026-09-25 第二批加）：标记检测与 PnP（OpenCV，经 Objective-C++ 外壳 PSOpenCV.mm）、逐帧记录、板位姿、选帧与覆盖。
+  # OpenCV 是 vendor/opencv2.xcframework 里的静态库（tools/build_opencv.sh 编出；vendor/ 不进 git，新检出的仓库要先运行一次该脚本）。
+  # PSOpenCV.h 只用 C 类型，经伞头文件 PropScanCore.h 给 Swift 用；OpenCV 的 C++ 头文件只在 .mm 里。
+  PropScanCore:
+    type: framework
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: Core/Sources
+        headerVisibility: public
+    dependencies:
+      - framework: vendor/opencv2.xcframework
+        embed: false
+      - sdk: Accelerate.framework        # OpenCV 的 LAPACK（旧接口，与流水线的 cv2 相同）
+      - sdk: libz.tbd                    # OpenCV core 的文件存储
+      - sdk: libc++.tbd
+    info:
+      path: Core/Info.plist
+      properties:
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andy.PropScanCore
+        PRODUCT_NAME: PropScanCore
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: "YES"
+        DEFINES_MODULE: "YES"
+        SWIFT_STRICT_CONCURRENCY: minimal
+        # Core 里有逐像素的循环（找桨、取彩色小图）。从 Xcode 直接 Run 是 Debug 构建，不开优化时这些循环慢十倍以上，
+        # 实时找桨会跟不上，所以 Core 在 Debug 下也开优化。
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        # 重解的 Metal 内核要与 Python 端逐位一致：关掉快速数学（-fmetal-math-mode=safe -fmetal-math-fp32-functions=precise），
+        # 与 pipeline/tools/gpu/gpu_server.swift 运行时编译用的 mathMode = .safe、mathFloatingPointFunctions = .precise 相同
+        MTL_FAST_MATH: "NO"
+        MTL_MATH_MODE: SAFE
+        MTL_MATH_FP32_FUNCTIONS: PRECISE
+        # PSOpenCV.mm 用 OpenCV 的 C++ 头文件。三个平台切片的头文件相同，取 macos-arm64 那份
+        HEADER_SEARCH_PATHS: ["$(inherited)", "$(PROJECT_DIR)/vendor/opencv2.xcframework/macos-arm64/Headers"]
+        CLANG_CXX_LANGUAGE_STANDARD: c++17
+
+  # iOS 采集端（FEATURES §1）。2026-09-23 起 iPhone 与 iPad 共用：iPad 启动直接显示标记板（iOS/Sources/Views/BoardDisplayView.swift）。
+  PropScan:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - iOS/Sources
+      - iOS/Assets.xcassets
+      - Shared/Sources
+      # iPad 显示的标记板规格与每个标记的黑白格。直接引用 fixture 里流水线用的同一个文件，不另存副本。
+      - path: fixture/ipad13/board_ipad.json
+        buildPhase: resources
+    dependencies:
+      - target: PropScanCore
+    info:
+      path: iOS/Info.plist
+      properties:
+        CFBundleDisplayName: PropScan
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        # 横屏是桌面模式采集用的：桨顺着画面长边才能在合适的距离上整支放进画面。
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        # iPad 四个方向都支持（iPad 分屏多任务要求）；标记板只有横屏放得下，竖屏时界面提示横过来。
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIRequiredDeviceCapabilities: [arm64]
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        NSCameraUsageDescription: "PropScan 用后置 LiDAR 与前置 TrueDepth 相机采集螺旋桨的深度与彩色帧。"
+        NSLocalNetworkUsageDescription: "PropScan 通过本地网络把采集帧实时发送到 Mac 端 PropScanMac。"
+        NSMotionUsageDescription: "PropScan 在原始记录里保存手机的加速度与角速度，供离线调试相机运动。"
+        NSBonjourServices: ["_propscan._tcp"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andy.PropScan
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_STRICT_CONCURRENCY: minimal
+        ENABLE_USER_SCRIPT_SANDBOXING: "YES"
+
+  # Mac 接收与重建端（FEATURES §2）
+  PropScanMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "15.0"
+    sources: [Mac/Sources, Mac/Assets.xcassets, Shared/Sources]
+    dependencies:
+      - target: PropScanCore
+    info:
+      path: Mac/Info.plist
+      properties:
+        CFBundleDisplayName: PropScanMac
+        NSPrincipalClass: NSApplication
+        NSHighResolutionCapable: true
+        LSMinimumSystemVersion: "15.0"
+        NSLocalNetworkUsageDescription: PropScanMac 通过本地网络接收 iPhone 上 PropScan 发来的深度帧与彩色帧，并发布 Bonjour 服务供 iPhone 发现。
+        NSBonjourServices:
+          - _propscan._tcp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andy.PropScanMac
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "Apple Development"
+        CODE_SIGNING_REQUIRED: "YES"
+        DEAD_CODE_STRIPPING: "YES"
+        MACOSX_DEPLOYMENT_TARGET: "15.0"
+
+schemes:
+  PropScan:
+    build:
+      targets:
+        PropScan: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  PropScanMac:
+    build:
+      targets:
+        PropScanMac: all
+    run:
+      config: Debug
+    archive:
+      config: Release

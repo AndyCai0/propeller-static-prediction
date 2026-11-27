@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+build/
+DerivedData/
+xcuserdata/
+# third-party datasets are not redistributed
+notes/datasets/*
+!notes/datasets/README.md

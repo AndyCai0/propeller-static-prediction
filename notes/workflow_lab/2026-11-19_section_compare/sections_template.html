@@ -1,0 +1,279 @@
+<title>桨叶截面对照</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* 版式：单栏读物，上面是可操作的截面图，下面是 0.05 mm 的来由和读图说明；像一张带注释的检验单。 */
+:root {
+  --bg: #f6f7f8;
+  --panel: #ffffff;
+  --ink: #1d2328;
+  --muted: #5d6872;
+  --rule: #d8dde2;
+  --grid: #e7ebee;
+  --design: #8a97a3;
+  --design-fill: rgba(138, 151, 163, 0.22);
+  --meas: #1f5fa8;
+  --meas2: #6a3fa0;
+  --torch: #d0701a;
+  --naca: #2f8a6f;
+  --accent: #1f5fa8;
+  --warn-bg: #fff6e8;
+  --warn-ink: #6b4510;
+  --f-text: "IBM Plex Sans", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14181b; --panel: #1b2024; --ink: #e4e8eb; --muted: #9aa5ae; --rule: #2e353b; --grid: #262c31;
+    --design: #8e9aa6; --design-fill: rgba(142, 154, 166, 0.20); --meas: #6aa6ec; --meas2: #b48be6; --torch: #f0954a; --naca: #5cc3a2;
+    --accent: #6aa6ec; --warn-bg: #2b2418; --warn-ink: #e9c98f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14181b; --panel: #1b2024; --ink: #e4e8eb; --muted: #9aa5ae; --rule: #2e353b; --grid: #262c31;
+  --design: #8e9aa6; --design-fill: rgba(142, 154, 166, 0.20); --meas: #6aa6ec; --meas2: #b48be6; --torch: #f0954a; --naca: #5cc3a2;
+  --accent: #6aa6ec; --warn-bg: #2b2418; --warn-ink: #e9c98f; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--f-text); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; font-weight: 600; text-wrap: balance; }
+h2 { font-size: 19px; margin: 0 0 10px; font-weight: 600; text-wrap: balance; }
+p { margin: 0 0 10px; max-width: 68ch; }
+.lede { color: var(--muted); }
+.note { background: var(--warn-bg); color: var(--warn-ink); border-radius: 6px; padding: 12px 14px; max-width: 72ch; }
+.note p { margin: 0; max-width: none; }
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 18px; display: grid; gap: 14px; min-width: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; }
+.ctl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ctl > span.lab { font-size: 13px; color: var(--muted); letter-spacing: 0.02em; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; flex-wrap: wrap; }
+.seg button { font: inherit; font-size: 13px; background: transparent; color: var(--ink); border: 0; padding: 5px 10px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button.on { background: var(--accent); color: var(--panel); }
+.seg button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+input[type=range] { width: 220px; max-width: 60vw; accent-color: var(--accent); }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.layers { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; }
+.layers label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.sw { display: inline-block; width: 18px; height: 0; border-top: 3px solid; vertical-align: middle; }
+.sw.fill { height: 10px; border: 1.5px solid var(--design); background: var(--design-fill); }
+.sw.dash { border-top-style: dashed; }
+.plot { overflow-x: auto; }
+.plot svg { display: block; width: 100%; height: auto; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.stat { border-top: 1px solid var(--rule); padding-top: 8px; display: grid; gap: 2px; }
+.stat .k { font-size: 12px; color: var(--muted); letter-spacing: 0.02em; }
+.stat .v { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 15px; }
+.stat .s { font-size: 12px; color: var(--muted); }
+table { border-collapse: collapse; font-size: 14px; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 500; color: var(--muted); font-size: 13px; }
+td { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.tbl { overflow-x: auto; }
+ul { margin: 0; padding-left: 20px; max-width: 70ch; display: grid; gap: 6px; }
+.small { font-size: 13px; color: var(--muted); }
+svg text { font-family: var(--f-text); fill: var(--muted); font-size: 12px; }
+svg .num { font-family: var(--f-mono); }
+@media (prefers-reduced-motion: no-preference) { .seg button { transition: background .12s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>桨叶截面对照</h1>
+    <p class="lede">两支 APC 桨（11x5、11x9）在 r/R 0.30 到 0.90 各站的截面：手机量得的外包轮廓、闪光灯法解出的压力面、APC 设计截面，再加一条 NACA 44xx 参照翼型。每条线都放在自己的前后缘连线坐标里，横轴沿弦长，纵轴垂直弦线，凸面（吸力面）朝上。</p>
+    <div class="note"><p><b>这里没有“真实截面”。</b>两支桨都没有被扫描或切开过。灰色的“设计截面”是按 APC 公开的 PE0 几何文件（弦长、扭转、厚度比）配 Clark Y 翼型放样出来的，PE0 注明用 Clark Y，但它是设计意图，不是这支桨的实测。P165 用结构光扫描 APC Thin Electric 10x5、10x7，发现实际截面与厂商标称不同，0.7R 附近接近 NACA 4412，所以页面另画一条同厚度比的 NACA 44xx 虚线，表示实物可能的另一种样子。</p></div>
+  </header>
+
+  <section class="panel" aria-label="截面查看器">
+    <div class="controls">
+      <div class="ctl"><span class="lab">采集</span><span class="seg" id="sess"></span></div>
+      <div class="ctl"><span class="lab">叶片</span><span class="seg" id="blade"><button data-v="A" class="on">A</button><button data-v="B">B</button></span></div>
+      <div class="ctl"><span class="lab">纵向放大</span><span class="seg" id="exag"><button data-v="1" class="on">1×（真实比例）</button><button data-v="2">2×</button><button data-v="4">4×</button></span></div>
+      <div class="ctl"><label class="lab" for="st">站位</label><input id="st" type="range" min="0" max="12" step="1" value="9"><span class="mono" id="stv"></span></div>
+    </div>
+    <div class="layers" id="layers">
+      <label><input type="checkbox" id="L-design" checked><span class="sw fill"></span>按 Clark Y 推算的截面（用 PE0 的弦长、厚度比；不是 APC 原始设计曲线）</label>
+      <label><input type="checkbox" id="L-meas" checked><span class="sw" style="border-color:var(--meas)"></span>手机量得轮廓（原始）</label>
+      <label><input type="checkbox" id="L-smooth" checked><span class="sw" style="border-color:var(--ink)"></span>手机量得轮廓（平滑后）</label>
+      <label><input type="checkbox" id="L-torch" checked><span class="sw" style="border-color:var(--torch)"></span>闪光灯法压力面（只有 11x9）</label>
+      <label><input type="checkbox" id="L-naca" checked><span class="sw dash" style="border-color:var(--naca)"></span>NACA 44xx 参照（同弦长、同厚度比）</label>
+    </div>
+    <div class="plot" id="plot"></div>
+    <div class="stats" id="stats"></div>
+    <p class="small" id="caption"></p>
+    <p class="small">细线是流水线原样输出的点，粗黑线是平滑后的结果。平滑分两步：每站先按弦向分格取最外侧的点，再做稳健局部二次拟合，往里凹进去的离群点降权（剪影法的错误多是某一帧往里切出缺口）；然后在相邻站位之间沿展向再平滑一次。只用量得的数据，不用任何参照。平滑能去掉缺口和锯齿，去不掉整段一起偏的误差。</p>
+  </section>
+
+  <section>
+    <h2>0.05 mm 这个要求从哪来</h2>
+    <p>这个数字是 10-23 给屏幕条纹仿真定验收线时取的：当时闪光灯法量出的凹深在 0.1 到 0.4 mm，取最小预期凹深 0.15 mm 的三分之一。它没有从推力或扭矩的敏感度推出来，也没有文献依据。</p>
+    <p>今天换一个更有意义的问法重新算：要分清实物是 Clark Y 还是 NACA 44xx，压力面要量得多准？两种翼型按同一弦长、同一厚度比放好，前后缘对齐、去掉整体倾斜后，压力面形状的差别如下表。0.6R 到 0.8R 之间是 0.08 到 0.2 mm。要把这样大小的差别可靠地分出来，测量误差要比它小两到三倍，也就是约 0.05 mm。0.05 mm 这个数事后看大致对得上，但理由是今天补的。</p>
+    <div class="tbl"><table id="yard"></table></div>
+    <p class="small">“形状差”是 Clark Y 与 NACA 44xx 压力面偏离量之差，在 x/c 0.05 到 0.95 上减去最佳直线后的最大值。“凹深”按闪光灯法同一定义：压力面朝外一侧的凸包与曲面之差的最大值。Clark Y 后段是平底，凹深为 0。</p>
+    <p>这里还要说清楚一件事：凹面不进入现在的叶素动量法输入，9-24 把设计翼型极曲线直接送进叶素动量法，推力误差反而从 6.8% 升到 10.0%。所以分清翼型对报告的主结论没有直接影响，它是下学期按截面取极曲线那条线才需要的。</p>
+  </section>
+
+  <section class="panel" aria-label="闪光灯法凹深">
+    <h2>闪光灯法量出的凹深与参照翼型</h2>
+    <p class="small">11x9 两次采集、两片叶各站的凹深。两次采集同一站差别常和数值本身一样大，所以 10-13 判定凹面定量不成立。两条参照线是按 11x9 设计弦长和 PE0 厚度比算的 NACA 44xx 凹深和 Clark Y 凹深。闪光灯法量出的凹深多在 0.1 到 0.4 mm，比两种参照翼型都深得多；是实物确实更凹，还是方法的系统误差，现在分不清。</p>
+    <div class="plot" id="depthplot"></div>
+  </section>
+
+  <section>
+    <h2>读图要点</h2>
+    <ul>
+      <li>外包轮廓是各视角剪影的交集，凹进去的地方会被桥接成直线，原理上看不到凹面。它能说明的是凸面和前后缘；11x5 的弦长、桨叶角与设计几何对得上的程度见每站下方数字。</li>
+      <li>闪光灯法的线由法向积分得到，整体倾斜已去掉，位置按量得的前后缘摆放，只能看形状。</li>
+      <li>11x5 是正面、反面两次采集拼合：凸面那半来自凸面朝上那次，压力面那半来自凹面朝上那次。11x9 两次都是凹面朝上。</li>
+      <li>设计截面与 NACA 参照都是按 PE0 放样的推算结果，不是测量；两者之间的差别就是“不知道实物是什么翼型”的范围。</li>
+      <li>数据来自 2026-10-11 重建的 3D 对比页（<span class="mono">交付物/52_figures</span>），整理脚本 <span class="mono">notes/workflow_lab/2026-11-19_section_compare/build.py</span>。</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const D = /*DATA*/null;
+const $ = s => document.querySelector(s);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const state = { p: 0, blade: 'A', exag: 1, st: 9 };
+const SVGNS = 'http://www.w3.org/2000/svg';
+
+// 采集选择
+const sessEl = $('#sess');
+D.props.forEach((P, i) => {
+  const b = document.createElement('button');
+  b.textContent = P.label.split('，')[0] + (P.prop === '11x9' ? (P.id.endsWith('s1004') ? ' 10-04' : ' 10-10') : ' 拼合');
+  b.title = P.label; b.dataset.v = i; if (i === 0) b.classList.add('on');
+  sessEl.appendChild(b);
+});
+function seg(el, key, cast) {
+  el.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    el.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    state[key] = cast(b.dataset.v); draw();
+  });
+}
+seg(sessEl, 'p', Number); seg($('#blade'), 'blade', String); seg($('#exag'), 'exag', Number);
+$('#st').addEventListener('input', e => { state.st = Number(e.target.value); draw(); });
+['design', 'meas', 'smooth', 'torch', 'naca'].forEach(k => $('#L-' + k).addEventListener('change', draw));
+
+function el(tag, attrs, parent) {
+  const n = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(n);
+  return n;
+}
+const fmt = (v, d = 2) => (v == null || isNaN(v)) ? '—' : Number(v).toFixed(d);
+
+function draw() {
+  const P = D.props[state.p];
+  const r = D.stations[state.st];
+  $('#stv').textContent = 'r/R ' + r.toFixed(2);
+  const row = P.rows.find(q => Math.abs(q.r - r) < 1e-6 && q.blade === state.blade);
+  const box = $('#plot'); box.innerHTML = '';
+  if (!row) { box.textContent = '这一站没有数据。'; $('#stats').innerHTML = ''; return; }
+  const show = k => $('#L-' + k).checked;
+  const k = state.exag;
+  // 范围
+  const all = [...row.design, ...row.naca, ...row.meas.flatMap(m => m.pts), ...(row.torch ? row.torch.pts : [])];
+  let x0 = Math.min(...all.map(p => p[0])), x1 = Math.max(...all.map(p => p[0]));
+  let y0 = Math.min(...all.map(p => p[1])), y1 = Math.max(...all.map(p => p[1]));
+  x0 = Math.floor(x0) - 0.5; x1 = Math.ceil(x1) + 0.5;
+  y0 = Math.min(y0, -0.5); y1 = Math.max(y1, 0.5);
+  const yr = Math.max(Math.abs(y0), Math.abs(y1));
+  y0 = Math.floor((y0 - 0.15 * yr) * 2) / 2; y1 = Math.ceil((y1 + 0.15 * yr) * 2) / 2;
+  const W = 900, ml = 46, mr = 14, mt = 14, mb = 34;
+  const sx = (W - ml - mr) / (x1 - x0);
+  const sy = sx * k;
+  const H = Math.round(mt + mb + (y1 - y0) * sy);
+  const X = x => ml + (x - x0) * sx, Y = y => mt + (y1 - y) * sy;
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `${P.label} ${state.blade} 叶 r/R ${r} 截面对照` }, box);
+  // 网格
+  const g = el('g', {}, svg);
+  const xstep = (x1 - x0) > 20 ? 2 : 1;
+  for (let x = Math.ceil(x0 / xstep) * xstep; x <= x1; x += xstep) {
+    el('line', { x1: X(x), x2: X(x), y1: mt, y2: H - mb, stroke: css('--grid'), 'stroke-width': 1 }, g);
+    if (x % (xstep * 2) === 0) { const t = el('text', { x: X(x), y: H - mb + 16, 'text-anchor': 'middle', class: 'num' }, g); t.textContent = x; }
+  }
+  const ystep = (y1 - y0) * k > 14 ? 1 : 0.5;
+  for (let y = Math.ceil(y0 / ystep) * ystep; y <= y1 + 1e-9; y += ystep) {
+    el('line', { x1: ml, x2: W - mr, y1: Y(y), y2: Y(y), stroke: Math.abs(y) < 1e-9 ? css('--rule') : css('--grid'), 'stroke-width': Math.abs(y) < 1e-9 ? 1.5 : 1 }, g);
+    const t = el('text', { x: ml - 6, y: Y(y) + 4, 'text-anchor': 'end', class: 'num' }, g); t.textContent = (+y.toFixed(1));
+  }
+  const tx = el('text', { x: W - mr, y: H - 6, 'text-anchor': 'end' }, g); tx.textContent = '沿弦长 x（mm，从前缘起）';
+  const ty = el('text', { x: ml, y: mt + 2, 'text-anchor': 'start', dy: '0.8em', dx: 6 }, g); ty.textContent = `垂直弦线 y（mm，纵向放大 ${k}×）`;
+  const path = (pts, close) => 'M' + pts.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('L') + (close ? 'Z' : '');
+  if (show('design')) el('path', { d: path(row.design, true), fill: css('--design-fill'), stroke: css('--design'), 'stroke-width': 1.5 }, svg);
+  if (show('naca')) el('path', { d: path(row.naca, true), fill: 'none', stroke: css('--naca'), 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }, svg);
+  if (show('meas')) row.meas.forEach((m, i) => {
+    const col = (P.prop === '11x5' && m.src === 'back') ? css('--meas2') : css('--meas');
+    el('path', { d: path(m.pts, !m.open), fill: 'none', stroke: col, 'stroke-width': show('smooth') && row.smooth ? 1 : 2, 'stroke-opacity': show('smooth') && row.smooth ? 0.55 : 1 }, svg);
+  });
+  if (show('smooth') && row.smooth) el('path', { d: path(row.smooth, true), fill: 'none', stroke: css('--ink'), 'stroke-width': 2 }, svg);
+  if (show('torch') && row.torch) el('path', { d: path(row.torch.pts, false), fill: 'none', stroke: css('--torch'), 'stroke-width': 2.2 }, svg);
+  // 数字
+  const dc = (row.c_meas / row.c_design - 1) * 100, db = row.beta_meas - row.beta_design;
+  const S = [
+    ['弦长 量得 / 设计', `${fmt(row.c_meas)} / ${fmt(row.c_design)} mm`, `相差 ${dc >= 0 ? '+' : ''}${fmt(dc, 1)}%`],
+    ['桨叶角 量得 / 设计', `${fmt(row.beta_meas, 1)}° / ${fmt(row.beta_design, 1)}°`, `相差 ${db >= 0 ? '+' : ''}${fmt(db, 1)}°`],
+    ['上侧离推算截面 原始', row.dev_upper ? `${fmt(row.dev_upper.raw[0])} / ${fmt(row.dev_upper.raw[1])} mm` : '—', '中位 / 最大，x/c 0.1 到 0.9'],
+    ['上侧离推算截面 平滑后', row.dev_upper ? `${fmt(row.dev_upper.smooth[0])} / ${fmt(row.dev_upper.smooth[1])} mm` : '—', '中位 / 最大'],
+    ['PE0 厚度比', `${fmt(row.t_ratio * 100, 1)}%`, `约 ${fmt(row.t_ratio * row.c_design, 1)} mm 厚`],
+    ['闪光灯法凹深', row.torch ? `${fmt(row.torch.depth)} mm` : '—', row.torch ? `去掉的倾斜 ${fmt(row.torch.tilt, 1)}°` : '这次采集没有闪光灯数据'],
+  ];
+  $('#stats').innerHTML = S.map(s => `<div class="stat"><span class="k">${s[0]}</span><span class="v">${s[1]}</span><span class="s">${s[2]}</span></div>`).join('');
+  $('#caption').textContent = P.label + (P.prop === '11x5' ? '。蓝线是凸面朝上那次给的凸面一半，紫线是凹面朝上那次给的压力面一半。压力面量得的线几乎贴着前后缘连线，比 Clark Y 设计截面的压力面高约 0.4 到 0.6 mm。10-11 查出并改了一部分原因（判错的帧），改后仍有这个差；是实物截面与 Clark Y 放样不同，还是测量偏差，现在分不清。' : '。这两次都是凹面朝上采集，压力面朝着相机；吸力面朝着桌面，只在很低的视角下看得到，所以那一侧的轮廓常常偏大或不规整，“朝相机一侧到设计面”的数字也只说明压力面那一侧。');
+}
+
+// 凹深图
+function drawDepth() {
+  const box = $('#depthplot'); box.innerHTML = '';
+  const S9 = D.props.filter(P => P.prop === '11x9');
+  const W = 900, H = 320, ml = 46, mr = 150, mt = 14, mb = 36;
+  const xs = D.stations, xa = 0.28, xb = 0.92, ymax = 1.1;
+  const X = x => ml + (x - xa) / (xb - xa) * (W - ml - mr), Y = y => mt + (ymax - y) / ymax * (H - mt - mb);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': '11x9 两次采集闪光灯法凹深与参照翼型凹深' }, box);
+  for (let y = 0; y <= ymax + 1e-9; y += 0.2) {
+    el('line', { x1: ml, x2: W - mr, y1: Y(y), y2: Y(y), stroke: y === 0 ? css('--rule') : css('--grid') }, svg);
+    const t = el('text', { x: ml - 6, y: Y(y) + 4, 'text-anchor': 'end', class: 'num' }, svg); t.textContent = y.toFixed(1);
+  }
+  xs.forEach((x, i) => { if (i % 2 === 0) { const t = el('text', { x: X(x), y: H - mb + 16, 'text-anchor': 'middle', class: 'num' }, svg); t.textContent = x.toFixed(1); } });
+  const t1 = el('text', { x: W - mr, y: H - 6, 'text-anchor': 'end' }, svg); t1.textContent = 'r/R';
+  const t2 = el('text', { x: ml + 6, y: mt + 12 }, svg); t2.textContent = '凹深（mm）';
+  // 参照线
+  const ref = D.yardstick.filter(q => q.prop === '11x9').sort((a, b) => a.r - b.r);
+  const line = (pts, col, dash, w) => el('path', { d: 'M' + pts.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('L'), fill: 'none', stroke: col, 'stroke-width': w || 1.6, 'stroke-dasharray': dash || '' }, svg);
+  line(ref.map(q => [q.r, q.hull_depth_naca_mm]), css('--naca'), '6 4');
+  line(ref.map(q => [q.r, q.hull_depth_clarky_mm]), css('--design'), '2 3');
+  const cols = [css('--meas'), css('--torch')];
+  S9.forEach((P, si) => ['A', 'B'].forEach(bl => {
+    const pts = P.rows.filter(q => q.blade === bl && q.torch).map(q => [q.r, q.torch.depth]);
+    line(pts, cols[si], bl === 'B' ? '1 0' : '', bl === 'A' ? 2 : 1.2);
+    pts.forEach(p => {
+      if (bl === 'A') el('circle', { cx: X(p[0]), cy: Y(Math.min(p[1], ymax)), r: 3.5, fill: cols[si] }, svg);
+      else el('rect', { x: X(p[0]) - 3.2, y: Y(Math.min(p[1], ymax)) - 3.2, width: 6.4, height: 6.4, fill: 'none', stroke: cols[si], 'stroke-width': 1.5 }, svg);
+    });
+  }));
+  // 图例
+  const L = [['10-04 A 叶', cols[0], 'c'], ['10-04 B 叶', cols[0], 's'], ['10-10 A 叶', cols[1], 'c'], ['10-10 B 叶', cols[1], 's'], ['NACA 44xx 参照', css('--naca'), 'd'], ['Clark Y（平底，0）', css('--design'), 'd']];
+  L.forEach((l, i) => {
+    const y = mt + 18 + i * 22, x = W - mr + 14;
+    if (l[2] === 'c') el('circle', { cx: x + 6, cy: y - 4, r: 3.5, fill: l[1] }, svg);
+    else if (l[2] === 's') el('rect', { x: x + 2.8, y: y - 7.2, width: 6.4, height: 6.4, fill: 'none', stroke: l[1], 'stroke-width': 1.5 }, svg);
+    else el('line', { x1: x, x2: x + 14, y1: y - 4, y2: y - 4, stroke: l[1], 'stroke-width': 1.6, 'stroke-dasharray': '6 4' }, svg);
+    const t = el('text', { x: x + 20, y }, svg); t.textContent = l[0];
+  });
+}
+
+function yardTable() {
+  const rows = D.yardstick.filter(q => q.prop === '11x5' && q.r >= 0.5).sort((a, b) => a.r - b.r);
+  $('#yard').innerHTML = '<thead><tr><th>11x5 站位</th><th>设计弦长</th><th>PE0 厚度比</th><th>Clark Y 与 NACA 44xx 压力面形状差</th><th>NACA 44xx 凹深</th><th>Clark Y 凹深</th></tr></thead><tbody>' +
+    rows.map(q => `<tr><td>r/R ${q.r.toFixed(2)}</td><td>${q.c_mm.toFixed(1)} mm</td><td>${(q.t_ratio * 100).toFixed(1)}%</td><td>${q.diff_shape_max_mm.toFixed(3)} mm</td><td>${q.hull_depth_naca_mm.toFixed(3)} mm</td><td>${q.hull_depth_clarky_mm.toFixed(3)} mm</td></tr>`).join('') + '</tbody>';
+}
+
+draw(); drawDepth(); yardTable();
+const mq = window.matchMedia('(prefers-color-scheme: dark)');
+if (mq.addEventListener) mq.addEventListener('change', () => { draw(); drawDepth(); });
+new MutationObserver(() => { draw(); drawDepth(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>

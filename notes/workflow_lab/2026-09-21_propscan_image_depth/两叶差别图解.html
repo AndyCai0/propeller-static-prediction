@@ -1,0 +1,480 @@
+<title>两叶差别图解</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F2F4F6; --paper:#FFFFFF; --ink:#1B2430; --ink-2:#4A5563; --ink-3:#7B8794;
+  --line:#D5DAE0; --line-2:#E6E9ED;
+  --a:#2F6DB5; --a-soft:#D9E6F5; --b:#D9782D; --b-soft:#F8E4D2;
+  --true:#2E8B57; --err:#C8352B; --note:#FFF6DC; --note-ink:#5C4A0C;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --serif:"Noto Serif SC","Songti SC","PingFang SC",serif;
+  --sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14181D; --paper:#1C2128; --ink:#E6EAEE; --ink-2:#B4BCC6; --ink-3:#7F8A96;
+    --line:#333B45; --line-2:#2A313A;
+    --a:#6FA3E0; --a-soft:#22344A; --b:#F09A55; --b-soft:#4A3222;
+    --true:#5FBF8A; --err:#E96A5F; --note:#3A3220; --note-ink:#F0DFA6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14181D; --paper:#1C2128; --ink:#E6EAEE; --ink-2:#B4BCC6; --ink-3:#7F8A96;
+  --line:#333B45; --line-2:#2A313A;
+  --a:#6FA3E0; --a-soft:#22344A; --b:#F09A55; --b-soft:#4A3222;
+  --true:#5FBF8A; --err:#E96A5F; --note:#3A3220; --note-ink:#F0DFA6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;padding-inline:20px;padding-block:32px 80px}
+.wrap{max-width:880px;margin:0 auto}
+h1{font-family:var(--serif);font-size:2rem;line-height:1.3;margin:0 0 .4rem;text-wrap:balance}
+h2{font-family:var(--serif);font-size:1.35rem;margin:3rem 0 .8rem;padding-top:1.2rem;border-top:1px solid var(--line);text-wrap:balance}
+h2 .no{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);letter-spacing:.08em;display:block;margin-bottom:.2rem}
+h3{font-size:1.05rem;margin:1.6rem 0 .4rem}
+p{margin:.6rem 0;max-width:68ch}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:70ch}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;color:var(--ink-3);text-transform:uppercase}
+.note{background:var(--note);color:var(--note-ink);border-radius:6px;padding:.7rem 1rem;margin:1rem 0;max-width:72ch}
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;margin:1rem 0;padding:0;list-style:none}
+.terms li{border-top:2px solid var(--line);padding-top:.4rem;font-size:.95rem}
+.terms b{display:block;color:var(--ink)}
+.terms span{color:var(--ink-2)}
+figure{margin:1.2rem 0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 14px 10px}
+figure svg{display:block;width:100%;height:auto;max-width:100%}
+figcaption{font-size:.9rem;color:var(--ink-2);margin-top:.6rem;line-height:1.6}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:.4rem 0 .6rem;font-size:.92rem}
+.ctrl label{display:flex;align-items:center;gap:8px}
+.ctrl input[type=range]{width:160px;accent-color:var(--a)}
+.ctrl button{font:inherit;font-size:.88rem;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.ctrl button:focus-visible,.ctrl input:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.readout{font-family:var(--mono);font-size:.9rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.readout b{font-weight:500}
+.readout .A{color:var(--a)} .readout .B{color:var(--b)} .readout .err{color:var(--err)} .readout .ok{color:var(--true)}
+table{border-collapse:collapse;width:100%;font-size:.93rem;margin:.8rem 0;font-variant-numeric:tabular-nums}
+th,td{padding:.45rem .6rem;border-bottom:1px solid var(--line-2);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--ink-2);font-size:.85rem;letter-spacing:.02em}
+td.num,th.num{text-align:right;font-family:var(--mono);font-size:.88rem;white-space:nowrap}
+.tablewrap{overflow-x:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--ink-2);margin:.3rem 0}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px;border-radius:2px}
+.key{display:flex;flex-wrap:wrap;gap:12px;margin:1rem 0}
+.key div{flex:1 1 220px;border-left:3px solid var(--line);padding:.2rem .8rem}
+.key div.A{border-color:var(--a)} .key div.B{border-color:var(--b)} .key div.err{border-color:var(--err)}
+.key b{display:block}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1rem 0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem}
+.steps li>b,.steps li>span{grid-column:2}
+.steps li::before{grid-row:1/span 2;counter-increment:s;content:counter(s);font-family:var(--mono);font-size:.95rem;color:var(--ink-3);border:1px solid var(--line);border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--ink-2);font-size:.95rem}
+.svg-ink{fill:var(--ink)} .svg-ink2{fill:var(--ink-2)} .svg-ink3{fill:var(--ink-3)}
+.svg-line{stroke:var(--line)} .svg-mono{font-family:var(--mono);font-size:11px}
+.svg-lab{font-family:var(--sans);font-size:12px}
+@media (prefers-reduced-motion: no-preference){ figure svg *{transition:none} }
+@media (max-width:520px){ body{font-size:15px} h1{font-size:1.6rem} .ctrl input[type=range]{width:120px} }
+</style>
+
+<div class="wrap">
+<div class="eyebrow">PropScan · 桌面模式 · 2026-09-22</div>
+<h1>两片叶量出的桨叶角为什么不一样</h1>
+<p class="lead">图解流水线怎么从几十张手机照片算出一站的桨叶角，误差在哪一步进来，试过的两种修法为什么没通过，接下来打算怎么改。每张图都可以拖动滑块试。</p>
+
+<ul class="terms">
+  <li><b>位姿</b><span>拍每一帧时手机的位置和朝向，由 ARKit 给出，再按桨的外形做慢漂移修正。</span></li>
+  <li><b>掩码</b><span>一帧画面里分割出来的“桨”的区域，用 macOS 自带的前景分割得到。</span></li>
+  <li><b>站位与截面</b><span>离桨心 0.85R 处垂直于展向切一刀，切出来的形状叫截面；一个半径叫一站。</span></li>
+  <li><b>外包区域</b><span>把所有帧的外形约束叠在一起，交集围出的一块区域，真实截面一定在它里面。</span></li>
+  <li><b>端点</b><span>截面上最靠前和最靠后的两点，即前缘点和后缘点，弦长和桨叶角都由这两点算出。</span></li>
+  <li><b>收敛</b><span>反复求解时结果不再变化。没收敛就是再算一轮结果还会明显变。</span></li>
+</ul>
+
+<h2><span class="no">第 1 步</span>一站的桨叶角是从截面的两个端点算出来的</h2>
+<p>手机绕着桨转一圈，流水线在每一站切一个平面，两片叶各得到一个截面。截面上前缘点比后缘点高，高度差除以宽度差，取反正切，就是这一站的桨叶角。弦长是两点的直线距离。</p>
+
+<figure>
+<svg viewBox="0 0 860 300" role="img" aria-label="俯视的两叶桨与 0.85R 站位切面，以及截面里桨叶角的定义">
+  <!-- left: top view -->
+  <g transform="translate(200,162)">
+    <circle r="120" fill="none" class="svg-line" stroke-width="1" stroke-dasharray="3 5"/>
+    <g fill="var(--ink-3)">
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(0)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(45)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(90)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(135)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(180)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(225)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(270)"/>
+      <rect x="-6" y="-129" width="12" height="18" rx="2" transform="rotate(315)"/>
+    </g>
+    <text x="0" y="-140" text-anchor="middle" class="svg-lab svg-ink3">手机绕一圈，每帧一个位姿</text>
+    <!-- blade A (right) -->
+    <path d="M12,-9 C40,-22 80,-20 108,-8 C114,-5 114,5 108,8 C80,18 40,14 12,9 Z" fill="var(--a-soft)" stroke="var(--a)" stroke-width="1.5"/>
+    <!-- blade B (left) -->
+    <path d="M-12,9 C-40,22 -80,20 -108,8 C-114,5 -114,-5 -108,-8 C-80,-18 -40,-14 -12,-9 Z" fill="var(--b-soft)" stroke="var(--b)" stroke-width="1.5"/>
+    <circle r="11" fill="var(--paper)" stroke="var(--ink-3)" stroke-width="1.5"/>
+    <!-- station lines at 0.85R -->
+    <line x1="95" y1="-30" x2="95" y2="30" stroke="var(--err)" stroke-width="2"/>
+    <line x1="-95" y1="-30" x2="-95" y2="30" stroke="var(--err)" stroke-width="2"/>
+    <text x="95" y="46" text-anchor="middle" class="svg-mono" fill="var(--err)">0.85R</text>
+    <text x="-95" y="46" text-anchor="middle" class="svg-mono" fill="var(--err)">0.85R</text>
+    <text x="60" y="-26" text-anchor="middle" class="svg-lab" fill="var(--a)" font-weight="700">A 叶</text>
+    <text x="-60" y="30" text-anchor="middle" class="svg-lab" fill="var(--b)" font-weight="700">B 叶</text>
+    <text x="0" y="112" text-anchor="middle" class="svg-lab svg-ink2">俯视：红线是切截面的位置</text>
+  </g>
+  <!-- right: section with angle -->
+  <g transform="translate(440,30)" id="f1sec"></g>
+</svg>
+<figcaption>左：俯视图，两片叶各在 0.85R 处切一个截面。右：截面平面，横向是桨盘平面方向，纵向是推力方向。桨叶角 β 由前缘点与后缘点的高度差 Δh 和宽度差 Δw 决定。</figcaption>
+</figure>
+
+<h2><span class="no">第 2 步</span>同样 1 毫米的误差，在外段变成更大的角度</h2>
+<p>把前缘点量高或量低 1 毫米，在弦长 22 毫米的 0.45R 站位大约错 2.4°，在弦长只有 15 毫米的 0.85R 站位错 3.8°。三次采集里，两叶换算成毫米的高度差沿展向都是 1 到 3 毫米，差不多；角度差向外增大，是因为外段的弦更短、经不起同样的毫米误差。拖动滑块看。</p>
+
+<figure>
+<div class="ctrl">
+  <label>前缘点高度误差 δ <input type="range" id="f2d" min="-3" max="3" step="0.1" value="1.5"> <span class="readout" id="f2dv">+1.5 mm</span></label>
+</div>
+<svg viewBox="0 0 860 260" id="f2svg" role="img" aria-label="高度误差换算成桨叶角误差的示意"></svg>
+<div class="readout" id="f2out"></div>
+<figcaption>左边按 0.45R（弦长 22.2 mm、桨叶角约 21°）画，右边按 0.85R（弦长 14.7 mm、桨叶角约 10°）画，都是 17:31 那次 A 叶的实际弦长。绿线是真实弦线，红线是前缘点抬高或压低 δ 之后的弦线。</figcaption>
+</figure>
+
+<h2><span class="no">第 3 步</span>外包区域是各帧外形的交集，位姿一偏，交集就变小</h2>
+<p>每一帧看到的桨的轮廓，投回截面平面后是一条约束：真实截面必须在这条线的内侧。几十帧的约束叠起来，围出外包区域。它是交集，所以只要有一帧的位姿偏了、把它的约束线往里推了一点，整块区域就被削掉一块，而且只会削小、不会补大。这就是流水线里“初值”偏小的来源，端点求解从这个偏小的初值出发。</p>
+
+<figure>
+<div class="ctrl">
+  <label>每帧位姿误差幅度 <input type="range" id="f3e" min="0" max="1.5" step="0.05" value="0.6"> <span class="readout" id="f3ev">±0.60 mm</span></label>
+  <label>帧数 <input type="range" id="f3n" min="6" max="40" step="2" value="20"> <span class="readout" id="f3nv">20</span></label>
+  <button id="f3re" type="button">换一组随机误差</button>
+</div>
+<svg viewBox="0 0 860 330" id="f3svg" role="img" aria-label="多帧约束线的交集随位姿误差缩小的示意"></svg>
+<div class="readout" id="f3out"></div>
+<figcaption>示意图。绿色是真实截面，灰色细线是每一帧给出的约束线（这里画成与截面相切的直线，实际是掩码投回来的边界），灰色区域是它们的交集。误差越大、帧越多，交集比真实截面小得越多。真实流水线里位姿修正后每帧仍有约 ±1 mm 的残差，0.85R 处交集的弦长比真值短 4% 到 5%。</figcaption>
+</figure>
+
+<h2><span class="no">第 4 步</span>端点不用交集的角，而是让各帧的边界线“投票”</h2>
+<p>为了纠正交集偏小，流水线在初值附近沿弦线取样，对每一帧找出它的边界线穿过弦线的位置和方向，得到一条边界线；几十条边界线不会正好交于一点，用抗离群的最小二乘求一个离它们都近的点，作为前缘点。设计意图是：各帧的位姿误差有正有负，投票之后正负相抵。</p>
+<p>这个意图成立的前提是，参与投票的帧的误差确实有正有负。如果参与的帧都来自同一段时间、同一侧方位，而位姿误差恰好在那段时间偏向一边，投票的结果就跟着偏，没有东西来抵消它。下面的图可以试：把误差改成“偏向一侧”，再把帧限制在一侧，看公共点怎么走。</p>
+
+<figure>
+<div class="ctrl">
+  <label>共同偏移（位姿漂移） <input type="range" id="f4b" min="-1" max="1" step="0.05" value="0"> <span class="readout" id="f4bv">0.00 mm</span></label>
+  <label>随机散布 <input type="range" id="f4n" min="0" max="0.8" step="0.05" value="0.3"> <span class="readout" id="f4nv">±0.30 mm</span></label>
+  <label><input type="checkbox" id="f4side"> 参与的帧只来自一侧</label>
+  <button id="f4re" type="button">换一组随机误差</button>
+</div>
+<svg viewBox="0 0 860 330" id="f4svg" role="img" aria-label="多帧边界线投票求前缘点的示意"></svg>
+<div class="readout" id="f4out"></div>
+<figcaption>示意图，把前缘画成半径 1.5 mm 的圆弧。灰线是各帧的边界线，绿点是真实前缘点，红点是投票求出的公共点。随机散布本身不太伤，共同偏移会整体推走公共点；帧只来自一侧时，公共点还会沿着那一侧滑。17:31 那次 0.85R 的 B 叶，一端 94% 的权重来自负方位一侧，各帧边界线的残差前半段中位 −0.22 mm、后半段 +0.87 mm。</figcaption>
+</figure>
+
+<h2><span class="no">第 5 步</span>投票只做两轮，第二轮的结果还在大幅移动</h2>
+<p>求出新端点后，程序用新端点连成新的弦线，再投票一次，一共两轮，然后就把第二轮的结果当作答案。把同一份数据继续算到七轮，保持掩码和位姿都不动，结果如下。第二轮到第三轮之间，B 叶在 0.85R 处变了 2.7°；到第七轮两叶从相差 9.4° 变成相差 4.4°。也就是说，停在第几轮，答案差好几度。</p>
+
+<figure>
+<svg viewBox="0 0 860 330" id="f5svg" role="img" aria-label="端点更新轮数与桨叶角的关系，17:31 采集实测"></svg>
+<figcaption>17:31 反面采集的实际数字。横轴是端点更新的轮数，第 2 轮是现在流水线停下的地方。虚线是 UIUC 实测的桨叶角。两叶本应几乎重合，第 2 轮时相差最大。</figcaption>
+</figure>
+
+<h2><span class="no">第 6 步</span>为什么偏差落在一片叶上，而不是两片叶一起偏</h2>
+<p>把第 4 步和第 5 步合起来看。位姿修正之后，残差随时间慢慢变（它不是随机的，而是有趋势）。对某一站的某一片叶，能看清前缘的帧是特定一段时间、特定一侧方位的帧，另一片叶是另一批帧。一片叶的帧散布在整段时间里，正负抵消得好；另一片叶的帧集中在一个时间窗、一侧方位，抵消不了。于是一片叶接近真值，另一片叶偏离。哪片叶偏、往哪边偏，取决于这次采集手机是怎么绕的，所以三次采集偏的叶和方向都不一样。</p>
+
+<figure>
+<svg viewBox="0 0 860 300" id="f6svg" role="img" aria-label="位姿残差随时间的趋势与两叶各自使用的帧的时间分布示意"></svg>
+<figcaption>示意图，用 17:31 那次 0.85R 的实际帧数画：上面是位姿残差随时间的趋势（画法示意，量级取自实测的边界线残差）；下面两行是两片叶前缘点投票时各帧的时间位置，点的大小是投票权重。A 叶 59 帧散布全程；B 叶 47 帧，权重集中在 25 到 45 秒、负方位一侧。</figcaption>
+</figure>
+
+<h2><span class="no">第 7 步</span>两种修法为什么没通过</h2>
+<p>验收线：三次采集每一站两叶差不超过 1.5°，并且对 UIUC 的弦长中位误差和桨叶角中位误差都不能变差。表里每格是“弦长中位误差 % / 桨叶角中位误差 ° / 两叶最大角差 °”。</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>方法</th><th class="num">23:17 贴桌</th><th class="num">13:04 架高正面</th><th class="num">17:31 架高反面</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td>现行算法（两轮投票）</td><td class="num">3.72 / 0.48 / 3.86</td><td class="num">2.05 / 1.07 / 9.75</td><td class="num">0.74 / 1.23 / 9.43</td><td>基线</td></tr>
+<tr><td>在原图上按颜色梯度重定边缘，再投票</td><td class="num">4.36 / 0.37 / 3.34</td><td class="num">1.42 / 1.26 / 8.55</td><td class="num">0.59 / 0.41 / 7.97</td><td>两叶差几乎没变</td></tr>
+<tr><td>投票做到七轮</td><td class="num">3.75 / 0.47 / 3.34</td><td class="num">1.94 / 1.33 / 14.87</td><td class="num">0.39 / 0.43 / 4.45</td><td>一次变好、一次变差</td></tr>
+</tbody>
+</table>
+</div>
+<div class="key">
+  <div class="err"><b>修法一修错了对象</b>掩码边界与原图真实边缘只差 1 个像素（约 0.15 mm），把这 1 个像素修掉，对每帧约 ±1 mm（6 个像素）的位姿残差没有帮助。</div>
+  <div class="err"><b>修法二没有稳定的落点</b>多做几轮，反面那次收拢了，13:04 那次两叶差反而从 9.8° 变到 14.9°。推断（未验证）：弦线方向偏了以后，沿弦线取样可能从桨叶的上下表面斜着穿出去，程序把穿出点当成前缘，下一轮弦线又跟着它转，端点就沿着表面滑走。</div>
+</div>
+<p>另外试过的：逐个剔除视角（最好也还差 8.4°）、按方位半圈、仰角高低、时间前后分组（没有哪一组能单独指认为坏帧）、事后加一个整桨倾角修正（最优常数修正后最大剩余差仍 1.9° / 4.0° / 3.1°）。这些都说明不是个别帧、个别方向的问题，也不是桨没放平。</p>
+
+<h2><span class="no">第 8 步</span>接下来怎么改</h2>
+<ol class="steps">
+  <li><b>让端点求解有稳定的落点</b><span>每轮记录端点移动量，小于 0.05 mm 就停，上限十轮，并记录是否收敛。先画出 13:04 七轮的端点轨迹，验证“沿表面滑走”的推断；属实就改成端点只允许在各帧边界线的交点附近移动，或者不沿弦线而沿轮廓法向取样。没收敛、两端帧数不足、帧只来自一侧的站位标记为不可靠，不进中位数。</span></li>
+  <li><b>把两叶差作为每站的不确定度报出来</b><span>现在报告只给两叶平均，把误差藏起来了。改成每站报 A、B 和差值，差值超过 1.5° 的站标出来。这项不改精度，改的是诚实程度，也是后面验证的依据。</span></li>
+  <li><b>从源头减小位姿残差</b><span>位姿修正现在按 8 秒一段求 4 个参数，段与段之间没有平滑约束、帧少的段没有约束。改成相邻段加连续性约束、按帧数加权。更进一步是用重建出来的截面轮廓反过来微调每一帧的位姿，位姿和形状交替求解；工作量大，先看前两项能把两叶差压到多少再决定。</span></li>
+</ol>
+<div class="note">反面那次覆盖不全（低圈只有 120°、63 帧）不是根源，覆盖全的两次同样有 3.9° 和 7.0° 的两叶差；但覆盖不全会让参与投票的帧更集中在一侧，把误差放大。下次采反面把四圈填满、低仰角两侧都覆盖。</div>
+<p>可靠性的口径不变：r/R 0.35 到 0.65 三次桨叶角互差在 0.6° 以内，可以用；0.75 到 0.85 目前只有一片叶可靠，平均值不可信，要等第一项改完再看。</p>
+<p class="eyebrow" style="margin-top:2.5rem">依据：DESIGN.md §13.21–13.22；9-22 诊断输出 scratchpad/out/blade_ab；数字均为 17:31 采集除非另注</p>
+</div>
+
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs){e.setAttribute(k,attrs[k]);}if(parent)parent.appendChild(e);return e;}
+function txt(parent,x,y,s,attrs){const t=el('text',Object.assign({x:x,y:y},attrs||{}),parent);t.textContent=s;return t;}
+const css=getComputedStyle(document.documentElement);
+function v(name){return css.getPropertyValue(name).trim();}
+const d2r=Math.PI/180;
+
+// airfoil-like section polygon in mm: chord c along +u (LE at u=0), thickness t, rotated by beta (deg). Returns [[w,h],...] with h up.
+function section(c,beta,t){
+  const pts=[];const n=40;
+  const th=function(x){return 5*t*(0.2969*Math.sqrt(x)-0.126*x-0.3516*x*x+0.2843*x*x*x-0.1015*x*x*x*x);};
+  const camb=function(x){return 0.03*(x-x*x)*4;};
+  for(let i=0;i<=n;i++){const x=i/n;pts.push([x*c,(camb(x)+th(x))*c]);}
+  for(let i=n;i>=0;i--){const x=i/n;pts.push([x*c,(camb(x)-th(x))*c]);}
+  // rotate so that LE is higher: chord goes from LE(0,0) down to TE at angle -beta
+  const cb=Math.cos(-beta*d2r),sb=Math.sin(-beta*d2r);
+  return pts.map(p=>[p[0]*cb-p[1]*sb,p[0]*sb+p[1]*cb]);
+}
+function pathOf(pts,X,Y){return pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')+'Z';}
+
+// ---------- Figure 1 right: section with beta ----------
+(function(){
+  const g=document.getElementById('f1sec');
+  const c=15,beta=10,s=15; // px per mm
+  const X=w=>w*s+40, Y=h=>120-h*s;
+  const pts=section(c,beta,0.11);
+  // shift so LE at (0,0)
+  el('path',{d:pathOf(pts,X,Y),fill:'var(--a-soft)',stroke:'var(--a)','stroke-width':1.5},g);
+  const LE=[0,0],TE=[c*Math.cos(-beta*d2r),c*Math.sin(-beta*d2r)];
+  el('line',{x1:X(LE[0]),y1:Y(LE[1]),x2:X(TE[0]),y2:Y(TE[1]),stroke:'var(--true)','stroke-width':2},g);
+  el('circle',{cx:X(LE[0]),cy:Y(LE[1]),r:4,fill:'var(--true)'},g);
+  el('circle',{cx:X(TE[0]),cy:Y(TE[1]),r:4,fill:'var(--true)'},g);
+  txt(g,X(LE[0])-8,Y(LE[1])-10,'前缘点',{class:'svg-lab svg-ink','text-anchor':'end'});
+  txt(g,X(TE[0])+8,Y(TE[1])+16,'后缘点',{class:'svg-lab svg-ink'});
+  // horizontal reference through TE
+  el('line',{x1:X(LE[0])-10,y1:Y(TE[1]),x2:X(TE[0])+30,y2:Y(TE[1]),stroke:'var(--ink-3)','stroke-width':1,'stroke-dasharray':'4 4'},g);
+  // Δw dimension
+  const yd=Y(TE[1])+40;
+  el('line',{x1:X(LE[0]),y1:yd,x2:X(TE[0]),y2:yd,stroke:'var(--ink-2)','stroke-width':1},g);
+  el('line',{x1:X(LE[0]),y1:Y(LE[1]),x2:X(LE[0]),y2:yd+4,stroke:'var(--ink-3)','stroke-width':.8,'stroke-dasharray':'2 3'},g);
+  el('line',{x1:X(TE[0]),y1:Y(TE[1]),x2:X(TE[0]),y2:yd+4,stroke:'var(--ink-3)','stroke-width':.8,'stroke-dasharray':'2 3'},g);
+  txt(g,(X(LE[0])+X(TE[0]))/2,yd+16,'宽度差 Δw',{class:'svg-lab svg-ink2','text-anchor':'middle'});
+  // Δh dimension
+  const xd=X(TE[0])+40;
+  el('line',{x1:xd,y1:Y(LE[1]),x2:xd,y2:Y(TE[1]),stroke:'var(--ink-2)','stroke-width':1},g);
+  el('line',{x1:X(LE[0]),y1:Y(LE[1]),x2:xd+4,y2:Y(LE[1]),stroke:'var(--ink-3)','stroke-width':.8,'stroke-dasharray':'2 3'},g);
+  txt(g,xd+8,(Y(LE[1])+Y(TE[1]))/2+4,'高度差 Δh',{class:'svg-lab svg-ink2'});
+  // angle arc at TE
+  const r=60;const a0=180-beta;
+  const ax=X(TE[0])+r*Math.cos(a0*d2r),ay=Y(TE[1])-r*Math.sin(a0*d2r);
+  el('path',{d:`M${X(TE[0])-r},${Y(TE[1])} A${r},${r} 0 0 0 ${ax.toFixed(1)},${ay.toFixed(1)}`,fill:'none',stroke:'var(--err)','stroke-width':1.5},g);
+  txt(g,X(TE[0])-r-8,Y(TE[1])-8,'β',{class:'svg-lab',fill:'var(--err)','font-weight':'700','font-size':'15'});
+  txt(g,X(LE[0]),Y(LE[1])+120,'桨叶角 β = arctan(Δh ÷ Δw)　弦长 = 两点距离',{class:'svg-lab svg-ink'});
+  txt(g,X(LE[0]),Y(LE[1])+138,'横向：桨盘平面方向　纵向：推力方向',{class:'svg-lab svg-ink3'});
+})();
+
+// ---------- Figure 2: amplification ----------
+(function(){
+  const svg=document.getElementById('f2svg'),out=document.getElementById('f2out'),sl=document.getElementById('f2d'),sv=document.getElementById('f2dv');
+  const st=[{name:'0.45R',c:22.2,beta:19.4,x0:40},{name:'0.85R',c:14.7,beta:8.0,x0:470}];
+  const s=13;
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    const d=parseFloat(sl.value);sv.textContent=(d>=0?'+':'')+d.toFixed(1)+' mm';
+    const rows=[];
+    st.forEach(o=>{
+      const X=w=>o.x0+40+w*s, Y=h=>150-h*s;
+      const g=el('g',{},svg);
+      txt(g,o.x0+40,30,o.name+'　弦长 '+o.c.toFixed(1)+' mm',{class:'svg-lab svg-ink','font-weight':'700'});
+      const pts=section(o.c,o.beta,0.10);
+      el('path',{d:pathOf(pts,X,Y),fill:'var(--a-soft)',stroke:'var(--a)','stroke-width':1.2},g);
+      const TE=[o.c*Math.cos(-o.beta*d2r),o.c*Math.sin(-o.beta*d2r)];
+      const dw=TE[0],dh=-TE[1];
+      el('line',{x1:X(0),y1:Y(0),x2:X(TE[0]),y2:Y(TE[1]),stroke:'var(--true)','stroke-width':2},g);
+      el('line',{x1:X(0),y1:Y(d),x2:X(TE[0]),y2:Y(TE[1]),stroke:'var(--err)','stroke-width':2,'stroke-dasharray':'6 4'},g);
+      el('circle',{cx:X(0),cy:Y(0),r:4,fill:'var(--true)'},g);
+      el('circle',{cx:X(0),cy:Y(d),r:4,fill:'var(--err)'},g);
+      // delta bracket
+      if(Math.abs(d)>0.05){
+        el('line',{x1:X(0)-14,y1:Y(0),x2:X(0)-14,y2:Y(d),stroke:'var(--err)','stroke-width':1.5},g);
+        txt(g,X(0)-20,(Y(0)+Y(d))/2+4,'δ',{class:'svg-lab',fill:'var(--err)','text-anchor':'end','font-weight':'700'});
+      }
+      const b1=Math.atan2(dh+d,dw)/d2r;
+      txt(g,o.x0+40,225,'真值 β = '+o.beta.toFixed(1)+'°　量得 β = '+b1.toFixed(1)+'°',{class:'svg-mono svg-ink'});
+      txt(g,o.x0+40,245,'误差 '+((b1-o.beta)>=0?'+':'')+(b1-o.beta).toFixed(1)+'°',{class:'svg-mono',fill:'var(--err)','font-weight':'500'});
+      rows.push({n:o.name,e:b1-o.beta});
+    });
+    out.innerHTML='同样 '+Math.abs(d).toFixed(1)+' mm 的高度误差：<b>'+rows[0].n+'</b> 错 <b class="err">'+Math.abs(rows[0].e).toFixed(1)+'°</b>，<b>'+rows[1].n+'</b> 错 <b class="err">'+Math.abs(rows[1].e).toFixed(1)+'°</b>。';
+  }
+  sl.addEventListener('input',draw);draw();
+})();
+
+// ---------- half-plane clipping ----------
+function clipHalf(poly,n,s){ // keep n·p <= s
+  const out=[];const m=poly.length;
+  for(let i=0;i<m;i++){
+    const P=poly[i],Q=poly[(i+1)%m];
+    const dp=n[0]*P[0]+n[1]*P[1]-s, dq=n[0]*Q[0]+n[1]*Q[1]-s;
+    if(dp<=0)out.push(P);
+    if((dp<0&&dq>0)||(dp>0&&dq<0)){const t=dp/(dp-dq);out.push([P[0]+t*(Q[0]-P[0]),P[1]+t*(Q[1]-P[1])]);}
+  }
+  return out;
+}
+function rng(seed){let x=seed||123456;return function(){x^=x<<13;x^=x>>>17;x^=x<<5;return ((x>>>0)%100000)/100000;};}
+
+// ---------- Figure 3: hull shrink ----------
+(function(){
+  const svg=document.getElementById('f3svg'),out=document.getElementById('f3out');
+  const se=document.getElementById('f3e'),sn=document.getElementById('f3n'),sev=document.getElementById('f3ev'),snv=document.getElementById('f3nv');
+  let seed=7;
+  const c=15,beta=10,s=24;
+  const X=w=>w*s+120, Y=h=>190-h*s;
+  const truth=section(c,beta,0.11);
+  // shift truth so its centroid ~ (7,−0.6)
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    const e=parseFloat(se.value),n=parseInt(sn.value);sev.textContent='±'+e.toFixed(2)+' mm';snv.textContent=n;
+    const R=rng(seed);
+    let poly=[[-30,-30],[60,-30],[60,30],[-30,30]];
+    const lines=[];
+    for(let i=0;i<n;i++){
+      const th=(i/n)*180+7;const nn=[Math.cos(th*d2r),Math.sin(th*d2r)];
+      for(const sg of [1,-1]){
+        const nv=[nn[0]*sg,nn[1]*sg];
+        let smax=-1e9;truth.forEach(p=>{const q=nv[0]*p[0]+nv[1]*p[1];if(q>smax)smax=q;});
+        const eps=(R()*2-1)*e;
+        poly=clipHalf(poly,nv,smax+eps);
+        lines.push({n:nv,s:smax+eps});
+      }
+    }
+    // draw lines
+    const gl=el('g',{},svg);
+    lines.forEach(L=>{
+      // point on line: n*s ; direction perpendicular
+      const px=L.n[0]*L.s,py=L.n[1]*L.s;const dx=-L.n[1],dy=L.n[0];
+      el('line',{x1:X(px-12*dx),y1:Y(py-12*dy),x2:X(px+12*dx),y2:Y(py+12*dy),stroke:'var(--line)','stroke-width':.8},gl);
+    });
+    el('path',{d:pathOf(poly,X,Y),fill:'var(--ink-3)','fill-opacity':.35,stroke:'var(--ink-2)','stroke-width':1.2},svg);
+    el('path',{d:pathOf(truth,X,Y),fill:'none',stroke:'var(--true)','stroke-width':2},svg);
+    // chords along true chord direction
+    const e1=[Math.cos(-beta*d2r),Math.sin(-beta*d2r)];
+    function extent(P){let lo=1e9,hi=-1e9,plo,phi;P.forEach(p=>{const q=p[0]*e1[0]+p[1]*e1[1];if(q<lo){lo=q;plo=p;}if(q>hi){hi=q;phi=p;}});return {len:hi-lo,lo:plo,hi:phi};}
+    const et=extent(truth),eh=extent(poly);
+    el('circle',{cx:X(eh.lo[0]),cy:Y(eh.lo[1]),r:4,fill:'var(--err)'},svg);
+    el('circle',{cx:X(eh.hi[0]),cy:Y(eh.hi[1]),r:4,fill:'var(--err)'},svg);
+    el('circle',{cx:X(et.lo[0]),cy:Y(et.lo[1]),r:3.5,fill:'var(--true)'},svg);
+    el('circle',{cx:X(et.hi[0]),cy:Y(et.hi[1]),r:3.5,fill:'var(--true)'},svg);
+    txt(svg,X(-2),Y(-9),'绿：真实截面　灰：各帧约束线的交集　红点：交集的两个端点',{class:'svg-lab svg-ink2'});
+    const short=(1-eh.len/et.len)*100;
+    // LE height error
+    const hErr=(eh.lo[1]-et.lo[1]);
+    out.innerHTML='真实弦长 <b>'+et.len.toFixed(2)+' mm</b>，交集的弦长 <b class="err">'+eh.len.toFixed(2)+' mm</b>（短 '+short.toFixed(1)+'%）；交集前缘点比真值低 <b class="err">'+(-hErr).toFixed(2)+' mm</b>。';
+  }
+  se.addEventListener('input',draw);sn.addEventListener('input',draw);
+  document.getElementById('f3re').addEventListener('click',()=>{seed=(seed*7919+13)%100003;draw();});
+  draw();
+})();
+
+// ---------- Figure 4: voting ----------
+(function(){
+  const svg=document.getElementById('f4svg'),out=document.getElementById('f4out');
+  const sb=document.getElementById('f4b'),sn=document.getElementById('f4n'),side=document.getElementById('f4side'),sbv=document.getElementById('f4bv'),snv=document.getElementById('f4nv');
+  let seed=11;
+  const s=70; // px per mm
+  const X=w=>w*s+330, Y=h=>170-h*s;
+  const r=1.5;const C=[r,0]; // circle center; LE point at (0,0)
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    const bias=parseFloat(sb.value),noise=parseFloat(sn.value);sbv.textContent=(bias>=0?'+':'')+bias.toFixed(2)+' mm';snv.textContent='±'+noise.toFixed(2)+' mm';
+    const R=rng(seed);
+    const m=10;const angs=[];
+    for(let i=0;i<m;i++){angs.push(side.checked?(196+i*(54/(m-1))):(135+i*(90/(m-1))));}
+    // draw section body hint (larger airfoil around LE)
+    el('path',{d:`M${X(0)},${Y(0)} A${r*s},${r*s} 0 0 1 ${X(C[0])},${Y(C[1]+r)} L${X(9)},${Y(1.7)} L${X(9)},${Y(-1.7)} L${X(C[0])},${Y(C[1]-r)} A${r*s},${r*s} 0 0 1 ${X(0)},${Y(0)} Z`,fill:'var(--a-soft)',stroke:'none'},svg);
+    txt(svg,X(6),Y(0)+4,'桨叶截面（前缘附近，放大）',{class:'svg-lab svg-ink3'});
+    // lines: n·p = n·C + r + eps
+    let A11=0,A12=0,A22=0,b1=0,b2=0;
+    angs.forEach(a=>{
+      const n=[Math.cos(a*d2r),Math.sin(a*d2r)];
+      const eps=bias+(R()*2-1)*noise;
+      const sv=n[0]*C[0]+n[1]*C[1]+r+eps;
+      const px=n[0]*sv,py=n[1]*sv;const dx=-n[1],dy=n[0];
+      el('line',{x1:X(px-3.2*dx),y1:Y(py-3.2*dy),x2:X(px+3.2*dx),y2:Y(py+3.2*dy),stroke:'var(--ink-3)','stroke-width':1},svg);
+      A11+=n[0]*n[0];A12+=n[0]*n[1];A22+=n[1]*n[1];b1+=n[0]*sv;b2+=n[1]*sv;
+    });
+    const det=A11*A22-A12*A12;const px=(A22*b1-A12*b2)/det,py=(A11*b2-A12*b1)/det;
+    el('path',{d:`M${X(0)},${Y(0)} A${r*s},${r*s} 0 0 1 ${X(C[0])},${Y(C[1]+r)}`,fill:'none',stroke:'var(--true)','stroke-width':2},svg);
+    el('path',{d:`M${X(0)},${Y(0)} A${r*s},${r*s} 0 0 0 ${X(C[0])},${Y(C[1]-r)}`,fill:'none',stroke:'var(--true)','stroke-width':2},svg);
+    el('circle',{cx:X(0),cy:Y(0),r:5,fill:'var(--true)'},svg);
+    el('circle',{cx:X(px),cy:Y(py),r:5,fill:'var(--err)'},svg);
+    el('line',{x1:X(0),y1:Y(0),x2:X(px),y2:Y(py),stroke:'var(--err)','stroke-width':1.2,'stroke-dasharray':'3 3'},svg);
+    txt(svg,X(0)+10,Y(0)-14,'真实前缘点',{class:'svg-lab',fill:'var(--true)','font-weight':'700'});
+    txt(svg,X(px)+10,Y(py)+18,'投票求出的点',{class:'svg-lab',fill:'var(--err)','font-weight':'700'});
+    txt(svg,30,300,side.checked?'参与的帧只来自下方一侧（方位集中）':'参与的帧来自各个方向',{class:'svg-lab svg-ink2'});
+    const dh=py, dw=px;
+    out.innerHTML='求出的点比真值：高度 <b class="err">'+(dh>=0?'+':'')+dh.toFixed(2)+' mm</b>，沿弦向 <b>'+(dw>=0?'+':'')+dw.toFixed(2)+' mm</b>。在 0.85R 处 1 mm 高度差约等于 3.8° 桨叶角。';
+  }
+  sb.addEventListener('input',draw);sn.addEventListener('input',draw);side.addEventListener('change',draw);
+  document.getElementById('f4re').addEventListener('click',()=>{seed=(seed*7919+13)%100003;draw();});
+  draw();
+})();
+
+// ---------- Figure 5: iteration chart (real data) ----------
+(function(){
+  const svg=document.getElementById('f5svg');
+  const data=[
+    {title:'r/R = 0.75',uiuc:12.4,A:[11.52,11.48,11.35,11.32,11.33,11.30],B:[16.29,14.78,15.24,15.57,15.69,15.75],x0:60,ymin:10,ymax:18},
+    {title:'r/R = 0.85',uiuc:10.3,A:[8.04,9.32,9.91,9.77,9.70,9.57],B:[17.47,14.76,14.26,13.76,14.42,13.92],x0:470,ymin:7,ymax:19}
+  ];
+  data.forEach(d=>{
+    const W=340,H=220,top=50;
+    const X=i=>d.x0+30+i*(W-60)/5, Y=v=>top+(d.ymax-v)/(d.ymax-d.ymin)*H;
+    const g=el('g',{},svg);
+    txt(g,d.x0+30,28,d.title,{class:'svg-lab svg-ink','font-weight':'700','font-size':'14'});
+    for(let v=d.ymin;v<=d.ymax;v+=2){el('line',{x1:d.x0+30,y1:Y(v),x2:d.x0+W-30,y2:Y(v),stroke:'var(--line-2)','stroke-width':1},g);txt(g,d.x0+22,Y(v)+4,v+'°',{class:'svg-mono svg-ink3','text-anchor':'end'});}
+    for(let i=0;i<6;i++){txt(g,X(i),top+H+18,String(i+2),{class:'svg-mono svg-ink2','text-anchor':'middle'});}
+    txt(g,d.x0+W/2,top+H+38,'端点更新轮数',{class:'svg-lab svg-ink3','text-anchor':'middle'});
+    el('line',{x1:d.x0+30,y1:Y(d.uiuc),x2:d.x0+W-30,y2:Y(d.uiuc),stroke:'var(--true)','stroke-width':1.5,'stroke-dasharray':'6 4'},g);
+    txt(g,d.x0+W-28,Y(d.uiuc)-6,'UIUC '+d.uiuc+'°',{class:'svg-mono',fill:'var(--true)','text-anchor':'end'});
+    // highlight current stop
+    el('rect',{x:X(0)-14,y:top-6,width:28,height:H+12,fill:'var(--err)','fill-opacity':.08,rx:4},g);
+    txt(g,X(0),top-12,'现在停在这里',{class:'svg-lab',fill:'var(--err)','text-anchor':'middle'});
+    [['A',d.A,'var(--a)'],['B',d.B,'var(--b)']].forEach(([k,arr,col])=>{
+      el('path',{d:arr.map((v,i)=>(i?'L':'M')+X(i)+','+Y(v)).join(' '),fill:'none',stroke:col,'stroke-width':2.2},g);
+      arr.forEach((v,i)=>el('circle',{cx:X(i),cy:Y(v),r:4,fill:col},g));
+      txt(g,X(5)+8,Y(arr[5])+4,k+' 叶 '+arr[5].toFixed(1)+'°',{class:'svg-mono',fill:col});
+    });
+    txt(g,X(0)+8,Y(d.A[0])+(d.A[0]<d.uiuc?14:-8),'A '+d.A[0].toFixed(1)+'°',{class:'svg-mono',fill:'var(--a)'});
+    txt(g,X(0)+8,Y(d.B[0])-8,'B '+d.B[0].toFixed(1)+'°',{class:'svg-mono',fill:'var(--b)'});
+  });
+})();
+
+// ---------- Figure 6: timeline ----------
+(function(){
+  const svg=document.getElementById('f6svg');
+  const X=t=>60+t*(760/120);
+  // drift curve (schematic)
+  const g=el('g',{},svg);
+  txt(g,60,24,'位姿残差随时间（示意，量级取自实测边界线残差）',{class:'svg-lab svg-ink2'});
+  const y0=95,sc=28; // px per mm
+  el('line',{x1:X(0),y1:y0,x2:X(120),y2:y0,stroke:'var(--line)','stroke-width':1},g);
+  txt(g,52,y0+4,'0',{class:'svg-mono svg-ink3','text-anchor':'end'});
+  txt(g,52,y0-sc+4,'+1 mm',{class:'svg-mono svg-ink3','text-anchor':'end'});
+  txt(g,52,y0+sc+4,'−1 mm',{class:'svg-mono svg-ink3','text-anchor':'end'});
+  const pts=[[0,-0.3],[15,-0.25],[30,-0.2],[45,-0.15],[55,0.05],[62,0.7],[70,1.0],[80,0.9],[95,0.6],[110,0.4],[120,0.35]];
+  el('path',{d:pts.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+(y0-p[1]*sc).toFixed(1)).join(' '),fill:'none',stroke:'var(--err)','stroke-width':2},g);
+  txt(g,X(30),y0+sc+14,'前半段中位 −0.22 mm',{class:'svg-mono',fill:'var(--err)','text-anchor':'middle'});
+  txt(g,X(88),y0-sc-12,'后半段中位 +0.87 mm',{class:'svg-mono',fill:'var(--err)','text-anchor':'middle'});
+  // frame rows
+  const R=rng(5);
+  function row(y,label,col,n,gen){
+    txt(g,X(0),y-14,label,{class:'svg-lab',fill:col,'font-weight':'700'});
+    el('line',{x1:X(0),y1:y,x2:X(120),y2:y,stroke:'var(--line-2)','stroke-width':1},g);
+    for(let i=0;i<n;i++){const [t,w]=gen(i);el('circle',{cx:X(t),cy:y,r:2+w*4,fill:col,'fill-opacity':.55},g);}
+  }
+  row(196,'A 叶前缘点用的帧（59）','var(--a)',59,i=>{const t=2+R()*114;return [t,0.4+R()*0.6];});
+  row(246,'B 叶前缘点用的帧（47）','var(--b)',47,i=>{let t,w;if(i<26){t=25+R()*20;w=0.7+R()*0.3;}else if(i<38){t=60+R()*20;w=0.15+R()*0.2;}else{t=80+R()*36;w=0.3+R()*0.3;}return [t,w];});
+  for(const t of [0,30,60,90,120]){txt(g,X(t),280,t+' s',{class:'svg-mono svg-ink3','text-anchor':'middle'});el('line',{x1:X(t),y1:262,x2:X(t),y2:268,stroke:'var(--ink-3)','stroke-width':1},g);}
+  txt(g,X(60),158,'A 的帧散在整段时间里，残差正负抵消；B 的大权重帧集中在 25 到 45 秒、一侧方位，抵消不了',{class:'svg-lab svg-ink2','text-anchor':'middle'});
+})();
+})();
+</script>

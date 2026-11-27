@@ -1,0 +1,333 @@
+{
+  "note": "封存于 2026-10-25 由 Andy 批准解除，只评分一次。",
+  "unsealed_at": "2026-10-25T21:54:22",
+  "seconds": 1.4,
+  "identities": [
+    {
+      "id": "APC_sport_8x4",
+      "brand": "APC",
+      "line": "",
+      "D": 8.0,
+      "p": 4.0,
+      "blades": 2,
+      "photo": null,
+      "manufacturer_line": "Sport",
+      "dealer_line": null,
+      "manufacturer_application": null,
+      "static_files": [
+        "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/apcsp_8x4_static_2681rd.txt"
+      ],
+      "admission_path": "notes/workflow_lab/2026-09-08_focused_line_batch/execution/review/APC_sport_8x4/admission_export/admission.json",
+      "admission_sha256": "9edd89a507542382638bc47d285fbe70635c75e7a07ec1b59578120eabef3330",
+      "photo_status": "unknown",
+      "roster_role": "validation_candidate_history_conflict_pending",
+      "roster_history_status": "pending_history_not_fresh"
+    },
+    {
+      "id": "APC_sport_14x13",
+      "brand": "APC",
+      "line": "",
+      "D": 14.0,
+      "p": 13.0,
+      "blades": 2,
+      "photo": null,
+      "manufacturer_line": "Sport",
+      "dealer_line": null,
+      "manufacturer_application": null,
+      "static_files": [
+        "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/apcsp_14x13_static_jb1048.txt"
+      ],
+      "admission_path": "notes/workflow_lab/2026-09-08_focused_line_batch/execution/review/APC_sport_14x13/admission_export/admission.json",
+      "admission_sha256": "b78ee1237e8f0a30b6b1948f4edd121f348011d36279329113b6db28f0cfc543",
+      "photo_status": "pending",
+      "roster_role": "validation_candidate_pending",
+      "roster_history_status": "pending_history_not_fresh"
+    },
+    {
+      "id": "Master-Airscrew_g_f_9x4",
+      "brand": "Master Airscrew",
+      "line": "",
+      "D": 9.0,
+      "p": 4.0,
+      "blades": 2,
+      "photo": null,
+      "manufacturer_line": "GF Series",
+      "dealer_line": null,
+      "manufacturer_application": null,
+      "static_files": [
+        "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/magf_9x4_static_2586rd.txt"
+      ],
+      "admission_path": "notes/workflow_lab/2026-09-08_focused_line_batch/execution/review/Master-Airscrew_g_f_9x4/admission_export/admission.json",
+      "admission_sha256": "11bfa2cdbd7e5f9605338b3aa6caee0db3c6db28617d80518189ee44ba1c5bcb",
+      "photo_status": "unknown",
+      "roster_role": "validation_candidate_pending",
+      "roster_history_status": "pending_history_not_fresh"
+    },
+    {
+      "id": "Master-Airscrew_g_f_11x5",
+      "brand": "Master Airscrew",
+      "line": "",
+      "D": 11.0,
+      "p": 5.0,
+      "blades": 2,
+      "photo": null,
+      "manufacturer_line": "GF Series",
+      "dealer_line": null,
+      "manufacturer_application": null,
+      "static_files": [
+        "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/magf_11x5_static_3027tg.txt"
+      ],
+      "admission_path": "notes/workflow_lab/2026-09-08_focused_line_batch/execution/review/Master-Airscrew_g_f_11x5/admission_export/admission.json",
+      "admission_sha256": "679842baa7febb699955138ef10d203414a8c99080e3dd753a7175e7007245fd",
+      "photo_status": "unknown",
+      "roster_role": "validation_candidate_pending",
+      "roster_history_status": "pending_history_not_fresh"
+    }
+  ],
+  "support_in_37": {
+    "APC_sport_8x4": {
+      "same_brand": 12,
+      "same_line": 4,
+      "D_inside": true,
+      "PD_inside": true,
+      "PD": 0.5
+    },
+    "APC_sport_14x13": {
+      "same_brand": 12,
+      "same_line": 4,
+      "D_inside": true,
+      "PD_inside": false,
+      "PD": 0.9285714285714286
+    },
+    "Master-Airscrew_g_f_9x4": {
+      "same_brand": 10,
+      "same_line": 4,
+      "D_inside": true,
+      "PD_inside": true,
+      "PD": 0.4444444444444444
+    },
+    "Master-Airscrew_g_f_11x5": {
+      "same_brand": 10,
+      "same_line": 4,
+      "D_inside": true,
+      "PD_inside": true,
+      "PD": 0.45454545454545453
+    }
+  },
+  "alpha_plan": {
+    "CT|B0": {
+      "nested_alpha": 1.0,
+      "inner_losses": [
+        0.15954054410526652,
+        0.15245187720189102,
+        0.1499783125615439,
+        0.14538545952770401
+      ]
+    },
+    "CT|B1": {
+      "nested_alpha": 1.0,
+      "inner_losses": [
+        0.16468296227591495,
+        0.15706155466446764,
+        0.15401888949606996,
+        0.1471704677410775
+      ]
+    },
+    "CT|B2ALL": {
+      "nested_alpha": 0.1,
+      "inner_losses": [
+        0.09860253378902653,
+        0.09652909713829075,
+        0.09545238101826244,
+        0.10391564369408471
+      ]
+    },
+    "CQ|B0": {
+      "nested_alpha": 0.1,
+      "inner_losses": [
+        0.15679826343471798,
+        0.14822643330002824,
+        0.1449479451676108,
+        0.152112443159085
+      ]
+    },
+    "CQ|B1": {
+      "nested_alpha": 0.1,
+      "inner_losses": [
+        0.16557185211763728,
+        0.15834300460193645,
+        0.15340868818387027,
+        0.15646165821298336
+      ]
+    },
+    "CQ|B2ALL": {
+      "nested_alpha": 0.1,
+      "inner_losses": [
+        0.08278314369480833,
+        0.08261054219319199,
+        0.0818881924905253,
+        0.10291038291464924
+      ]
+    }
+  },
+  "target_file_sha256": {
+    "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/apcsp_8x4_static_2681rd.txt": "1c3677a9d3b685b61358765ebfd8e67f0fba82ce554267db82336c4b0504c220",
+    "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/apcsp_14x13_static_jb1048.txt": "912d39f5d63eb8a4f5131f03c83efd38e5af976bc7e46e779448430892032e94",
+    "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/magf_9x4_static_2586rd.txt": "793c6c59b6efa08937b454d7d0cdeabcf004eca65f4a96b676c5ad0894bda5ae",
+    "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/magf_11x5_static_3027tg.txt": "91efa776a3d1e072647f6d140dc1f16f5dab5f508159e6a68a9d6c1d2e8ecf9c"
+  },
+  "rejected_rows": [],
+  "n_rows": {
+    "APC_sport_8x4": 16,
+    "APC_sport_14x13": 16,
+    "Master-Airscrew_g_f_9x4": 16,
+    "Master-Airscrew_g_f_11x5": 16
+  },
+  "summary": [
+    {
+      "setting": "fixed",
+      "method": "B0",
+      "target": "CQ",
+      "n": 4,
+      "median": 13.54578859900144,
+      "mean": 13.33519042433364,
+      "q1": 8.657249066871321,
+      "q3": 18.223729956463757,
+      "max": 19.449773457229437,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "fixed",
+      "method": "B0",
+      "target": "CT",
+      "n": 4,
+      "median": 14.51108090956292,
+      "mean": 12.023847419544927,
+      "q1": 10.549721339009693,
+      "q3": 15.985206990098153,
+      "max": 16.646073610609694,
+      "worst_id": "APC_sport_8x4"
+    },
+    {
+      "setting": "fixed",
+      "method": "B1",
+      "target": "CQ",
+      "n": 4,
+      "median": 9.466971731644296,
+      "mean": 9.286327778121173,
+      "q1": 8.939710769281444,
+      "q3": 9.813588740484025,
+      "max": 10.849023936417504,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "fixed",
+      "method": "B1",
+      "target": "CT",
+      "n": 4,
+      "median": 5.188138053721811,
+      "mean": 6.950454721473816,
+      "q1": 3.7231003768912805,
+      "q3": 8.415492398304346,
+      "max": 14.176232044237915,
+      "worst_id": "APC_sport_8x4"
+    },
+    {
+      "setting": "fixed",
+      "method": "B2ALL",
+      "target": "CQ",
+      "n": 4,
+      "median": 8.14644185517101,
+      "mean": 8.090171394474307,
+      "q1": 6.883047387561536,
+      "q3": 9.353565862083784,
+      "max": 10.688637021529493,
+      "worst_id": "APC_sport_8x4"
+    },
+    {
+      "setting": "fixed",
+      "method": "B2ALL",
+      "target": "CT",
+      "n": 4,
+      "median": 7.955250936747252,
+      "mean": 8.081027147053675,
+      "q1": 5.992477958747057,
+      "q3": 10.043800125053869,
+      "max": 13.902533259000737,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B0",
+      "target": "CQ",
+      "n": 4,
+      "median": 14.486879798259963,
+      "mean": 13.87599377126029,
+      "q1": 9.957740853617837,
+      "q3": 18.40513271590242,
+      "max": 19.35410350210023,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B0",
+      "target": "CT",
+      "n": 4,
+      "median": 19.269119918366343,
+      "mean": 16.90387294405693,
+      "q1": 15.447878877523593,
+      "q3": 20.725113984899675,
+      "max": 21.61298893927836,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B1",
+      "target": "CQ",
+      "n": 4,
+      "median": 10.278074103206203,
+      "mean": 10.117254723930415,
+      "q1": 9.610539167120738,
+      "q3": 10.78478966001588,
+      "max": 11.724630006411513,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B1",
+      "target": "CT",
+      "n": 4,
+      "median": 15.057549701225806,
+      "mean": 14.201281243919588,
+      "q1": 11.978851982318517,
+      "q3": 17.279978962826878,
+      "max": 18.94132488116488,
+      "worst_id": "APC_sport_8x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B2ALL",
+      "target": "CQ",
+      "n": 4,
+      "median": 10.670943701880361,
+      "mean": 9.4268051163622,
+      "q1": 9.33794472271679,
+      "q3": 10.75980409552577,
+      "max": 10.86511505025734,
+      "worst_id": "APC_sport_8x4"
+    },
+    {
+      "setting": "nested",
+      "method": "B2ALL",
+      "target": "CT",
+      "n": 4,
+      "median": 7.5342918749634205,
+      "mean": 8.639536106192317,
+      "q1": 3.134639530707797,
+      "q3": 13.039188450447941,
+      "max": 17.26862733759705,
+      "worst_id": "Master-Airscrew_g_f_9x4"
+    }
+  ],
+  "case": "四个保留型号的品牌和产品线都在 37 个训练型号中出现过，属于“同产品线新桨”情况。"
+}

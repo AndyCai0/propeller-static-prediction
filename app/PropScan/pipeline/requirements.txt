@@ -1,0 +1,6 @@
+# Python 3.9（/usr/bin/python3）；Open3D 0.18 是该版本最后一个提供安装包的版本，numpy 须低于 2
+numpy<2
+opencv-contrib-python
+open3d==0.18.0
+matplotlib
+scikit-image<0.25

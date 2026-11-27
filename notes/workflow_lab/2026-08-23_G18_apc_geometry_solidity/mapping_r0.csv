@@ -1,0 +1,84 @@
+prop,family,series_name_uiuc,D_in,P_in,status,pe0_file,pe0_model,pe0_suffix,pe0_D_2R,pe0_D_minus_nominal,pe0_P_quoted_max,pe0_n_stations,pe0_sim_date,reason,same_size_other_series,n_rows_static,volumes
+apce_10x5,apce,Thin Electric,10.0,5.0,matched,10x5E-PERF.PE0,10x5E,E,10.0,0.0,5.0,51,02/24/2026,,10x5-PERF.PE0[];10x5M-LH-PERF.PE0[M-LH],16,volume-1
+apce_10x7,apce,Thin Electric,10.0,7.0,matched,10x7E-PERF.PE0,10x7E,E,10.0,0.0,7.0,51,02/24/2026,,10x7-PERF.PE0[];10x7SF-PERF.PE0[SF],16,volume-1
+apce_11x10,apce,Thin Electric,11.0,10.0,matched,11x10E-PERF.PE0,11x10E,E,11.0,0.0,10.0,51,02/24/2026,,11x10-PERF.PE0[],16,volume-1
+apce_11x5.5,apce,Thin Electric,11.0,5.5,matched,11x55E-PERF.PE0,11x5.5E,E,11.0,0.0,5.5,51,02/24/2026,,11x55MR-PERF.PE0[MR];11x55R-RH-PERF.PE0[R-RH],16,volume-1
+apce_11x7,apce,Thin Electric,11.0,7.0,matched,11x7E-PERF.PE0,11x7E,E,11.0,0.0,7.0,51,02/24/2026,,11x7-PERF.PE0[];11x7E-3-PERF.PE0[E-3];11x7SF-PERF.PE0[SF],16,volume-1
+apce_11x8,apce,Thin Electric,11.0,8.0,matched,11x8E-PERF.PE0,11x8E,E,11.0,0.0,8.0038,51,02/24/2026,,11x8-PERF.PE0[];11x8F-PERF.PE0[F],16,volume-1
+apce_11x8.5,apce,Thin Electric,11.0,8.5,matched,11x85E-PERF.PE0,11x8.5E,E,11.0,0.0,8.5,51,02/24/2026,,,16,volume-1
+apce_12x10,apce,Thin Electric,12.0,10.0,matched,12x10E-PERF.PE0,12x10E,E,12.0,0.0,10.0,51,02/24/2026,,12x10-PERF.PE0[];12x10W-PERF.PE0[W],14,volume-4
+apce_12x6,apce,Thin Electric,12.0,6.0,matched,12x6E-PERF.PE0,12x6E,E,12.0,0.0,6.0,51,02/24/2026,,12x6-PERF.PE0[];12x6EP(F2B)-PERF.PE0[EP(F2B)];12x6SF-PERF.PE0[SF],14,volume-4
+apce_12x8,apce,Thin Electric,12.0,8.0,matched,12x8E-PERF.PE0,12x8E,E,12.0,0.0,8.0,51,02/24/2026,,12x8-PERF.PE0[];12x8SF-PERF.PE0[SF],14,volume-4
+apce_13x10,apce,Thin Electric,13.0,10.0,matched,13x10E-PERF.PE0,13x10E,E,12.94,-0.06,10.0,51,02/24/2026,,13x10-PERF.PE0[];13x10F-PERF.PE0[F],14,volume-4
+apce_13x65,apce,Thin Electric,13.0,6.5,matched,13x65E-PERF.PE0,13x6.5E,E,12.94,-0.06,6.5,51,02/24/2026,,13x65E(F2B)-PERF.PE0[E(F2B)],14,volume-4
+apce_13x8,apce,Thin Electric,13.0,8.0,matched,13x8E-PERF.PE0,13x8E,E,12.94,-0.06,8.0,51,02/24/2026,,13x8-PERF.PE0[],14,volume-4
+apce_14x10,apce,Thin Electric,14.0,10.0,matched,14x10E-PERF.PE0,14x10E,E,14.0,0.0,10.0,51,02/24/2026,,14x10-PERF.PE0[];14x10F-PERF.PE0[F],12,volume-4
+apce_14x12,apce,Thin Electric,14.0,12.0,matched,14x12E-PERF.PE0,14x12E,E,14.0,0.0,12.0,51,02/24/2026,,14x12-PERF.PE0[];14x12N-PERF.PE0[N],16,volume-1
+apce_14x7,apce,Thin Electric,14.0,7.0,matched,14x7E-PERF.PE0,14x7E,E,14.0,0.0,7.0,51,02/24/2026,,14x7-PERF.PE0[],14,volume-4
+apce_14x85,apce,Thin Electric,14.0,8.5,matched,14x85E-PERF.PE0,14x8.5E,E,14.0,0.0,8.5,51,02/24/2026,,,14,volume-4
+apce_16x10,apce,Thin Electric,16.0,10.0,matched,16x10E-PERF.PE0,16x10E,E,16.0,0.0,10.0,51,02/24/2026,,16x10-PERF.PE0[],12,volume-4
+apce_16x12,apce,Thin Electric,16.0,12.0,matched,16x12E-PERF.PE0,16x12E,E,16.0,0.0,12.0,51,02/24/2026,,16x12-PERF.PE0[],11,volume-4
+apce_16x8,apce,Thin Electric,16.0,8.0,matched,16x8E-PERF.PE0,16x8E,E,16.0,0.0,8.0,51,02/24/2026,,16x8-PERF.PE0[],13,volume-4
+apce_17x12,apce,Thin Electric,17.0,12.0,matched,17x12E-PERF.PE0,17x12E,E,16.96,-0.04,12.0,51,02/24/2026,,17x12W-PERF.PE0[W],16,volume-1
+apce_18x10,apce,Thin Electric,18.0,10.0,matched,18x10E-PERF.PE0,18x10E,E,18.0,0.0,10.0,51,02/24/2026,,18x10-PERF.PE0[],10,volume-4
+apce_18x12,apce,Thin Electric,18.0,12.0,matched,18x12E-PERF.PE0,18x12E,E,18.0,0.0,12.0,51,02/24/2026,,18x12-PERF.PE0[];18x12WE-PERF.PE0[WE],10,volume-4
+apce_18x8,apce,Thin Electric,18.0,8.0,matched,18x8E-PERF.PE0,18x8E,E,18.0,0.0,8.0,51,02/24/2026,,18x8-PERF.PE0[];18x8W-PERF.PE0[W],11,volume-4
+apce_19x12,apce,Thin Electric,19.0,12.0,matched,19x12E-PERF.PE0,19x12E,E,19.0,0.0,12.0,51,02/24/2026,,19x12WE-PERF.PE0[WE],16,volume-1
+apce_20x10,apce,Thin Electric,20.0,10.0,matched,20x10E-PERF.PE0,20x10E,E,20.0,0.0,10.0,51,02/24/2026,,20x10-PERF.PE0[];20x10PN-PERF.PE0[PN];20x10W-PERF.PE0[W],8,volume-4
+apce_21x13,apce,Thin Electric,21.0,13.0,matched,21x13E-PERF.PE0,21x13E,E,21.0,0.0,13.0,51,02/24/2026,,21x13WE-PERF.PE0[WE],7,volume-4
+apce_8x4,apce,Thin Electric,8.0,4.0,matched,8x4E-PERF.PE0,8x4E,E,8.0,0.0,4.0,51,02/24/2026,,8x4-PERF.PE0[];8x4F-PERF.PE0[F],16,volume-1
+apce_8x6,apce,Thin Electric,8.0,6.0,matched,8x6E-PERF.PE0,8x6E,E,8.0,0.0,6.0,51,02/24/2026,,8x6-PERF.PE0[];8x6SF-PERF.PE0[SF],16,volume-1
+apce_8x8,apce,Thin Electric,8.0,8.0,matched,8x8E-PERF.PE0,8x8E,E,8.0,0.0,8.0,51,02/24/2026,,8x8-PERF.PE0[],16,volume-1
+apce_9x4.5,apce,Thin Electric,9.0,4.5,matched,9x45E-PERF.PE0,9x4.5E,E,9.0,0.0,4.5,51,02/24/2026,,9x45MR-PERF.PE0[MR];9x45MRF-RH-PERF.PE0[MRF-RH];9x45R-RH-PERF.PE0[R-RH],16,volume-1
+apce_9x6,apce,Thin Electric,9.0,6.0,matched,9x6E-PERF.PE0,9x6E,E,9.0,0.0,6.0,51,02/24/2026,,9x6-4-PERF.PE0[-4];9x6-PERF.PE0[];9x6N-PERF.PE0[N];9x6SF-PERF.PE0[SF],16,volume-1
+apce_9x7.5,apce,Thin Electric,9.0,7.5,matched,9x75E-PERF.PE0,9x7.5E,E,9.0,0.0,7.5,51,02/24/2026,,9x75-PERF.PE0[];9x75SF-PERF.PE0[SF],16,volume-1
+apce_9x9,apce,Thin Electric,9.0,9.0,matched,9x9E-PERF.PE0,9x9E,E,9.0,0.0,9.0,51,02/24/2026,,9x9-PERF.PE0[],16,volume-1
+apcsf_10x4.7,apcsf,Slow Flyer,10.0,4.7,matched,10x47SF-PERF.PE0,10x4.7SF,SF,10.0,0.0,4.7,51,02/24/2026,,,16,volume-1
+apcsf_10x7,apcsf,Slow Flyer,10.0,7.0,matched,10x7SF-PERF.PE0,10x7SF,SF,10.0,0.0,7.0,51,02/24/2026,,10x7-PERF.PE0[];10x7E-PERF.PE0[E],16,volume-1
+apcsf_11x3.8,apcsf,Slow Flyer,11.0,3.8,matched,11x38SF-PERF.PE0,11x3.8SF,SF,11.0,0.0,3.8,51,02/24/2026,,,16,volume-1
+apcsf_11x4.7,apcsf,Slow Flyer,11.0,4.7,matched,11x47SF-PERF.PE0,11x4.7SF,SF,11.0,0.0,4.7,51,02/24/2026,,,16,volume-1
+apcsf_11x7,apcsf,Slow Flyer,11.0,7.0,matched,11x7SF-PERF.PE0,11x7SF,SF,11.0,0.0,7.0,51,02/24/2026,,11x7-PERF.PE0[];11x7E-3-PERF.PE0[E-3];11x7E-PERF.PE0[E],16,volume-1
+apcsf_8x3.8,apcsf,Slow Flyer,8.0,3.8,matched,8x38SF-PERF.PE0,8x3.8SF,SF,8.0,0.0,3.8,51,02/24/2026,,8x375-PERF.PE0[],16,volume-1
+apcsf_8x6,apcsf,Slow Flyer,8.0,6.0,matched,8x6SF-PERF.PE0,8x6SF,SF,8.0,0.0,6.0,51,02/24/2026,,8x6-PERF.PE0[];8x6E-PERF.PE0[E],16,volume-1
+apcsf_9x3.8,apcsf,Slow Flyer,9.0,3.8,matched,9x38SF-PERF.PE0,9x3.8SF,SF,9.0,0.0,3.8,51,02/24/2026,,,16,volume-1
+apcsf_9x4.7,apcsf,Slow Flyer,9.0,4.7,matched,9x47SF-PERF.PE0,9x4.7SF,SF,9.0,0.0,4.7,51,02/24/2026,,,16,volume-1
+apcsf_9x6,apcsf,Slow Flyer,9.0,6.0,matched,9x6SF-PERF.PE0,9x6SF,SF,9.0,0.0,6.0,51,02/24/2026,,9x6-4-PERF.PE0[-4];9x6-PERF.PE0[];9x6E-PERF.PE0[E];9x6N-PERF.PE0[N],16,volume-1
+apcsf_9x7.5,apcsf,Slow Flyer,9.0,7.5,matched,9x75SF-PERF.PE0,9x7.5SF,SF,9.0,0.0,7.5,51,02/24/2026,,9x75-PERF.PE0[];9x75E-PERF.PE0[E],16,volume-1
+apcsp_10x10,apcsp,Sport,10.0,10.0,matched,10x10-PERF.PE0,10x10,,10.0,0.0,10.0,51,02/24/2026,,10x10E-PERF.PE0[E];10x10M-JK-PERF.PE0[M-JK],16,volume-1
+apcsp_10x3,apcsp,Sport,10.0,3.0,matched,10x3-PERF.PE0,10x3,,10.0,0.0,3.0,51,02/24/2026,,,16,volume-1
+apcsp_10x4,apcsp,Sport,10.0,4.0,matched,10x4-PERF.PE0,10x4,,10.0,0.0,4.0,51,02/24/2026,,10x4M-LH-PERF.PE0[M-LH],16,volume-1
+apcsp_10x5,apcsp,Sport,10.0,5.0,matched,10x5-PERF.PE0,10x5,,10.0,0.0,5.0,51,02/24/2026,,10x5E-PERF.PE0[E];10x5M-LH-PERF.PE0[M-LH],16,volume-1
+apcsp_10x6,apcsp,Sport,10.0,6.0,matched,10x6-PERF.PE0,10x6,,10.0,0.0,6.0,51,02/24/2026,,10x6-4-PERF.PE0[-4];10x6E-PERF.PE0[E];10x6F-PERF.PE0[F],16,volume-1
+apcsp_10x7,apcsp,Sport,10.0,7.0,matched,10x7-PERF.PE0,10x7,,10.0,0.0,7.0,51,02/24/2026,,10x7E-PERF.PE0[E];10x7SF-PERF.PE0[SF],16,volume-1
+apcsp_10x8,apcsp,Sport,10.0,8.0,matched,10x8-PERF.PE0,10x8,,10.0,0.0,8.0,51,02/24/2026,,10x8E-PERF.PE0[E];10x8M-LH-PERF.PE0[M-LH],16,volume-1
+apcsp_10x9,apcsp,Sport,10.0,9.0,matched,10x9-PERF.PE0,10x9,,10.0,0.0,9.0,51,02/24/2026,,,16,volume-1
+apcsp_11x3,apcsp,Sport,11.0,3.0,matched,11x3-PERF.PE0,11x3,,11.0,0.0,3.0,51,02/24/2026,,,16,volume-1
+apcsp_11x4,apcsp,Sport,11.0,4.0,matched,11x4-PERF.PE0,11x4,,11.0,0.0,4.0,51,02/24/2026,,,16,volume-1
+apcsp_11x5,apcsp,Sport,11.0,5.0,matched,11x5-PERF.PE0,11x5,,11.0,0.0,5.0,51,02/24/2026,,,16,volume-1
+apcsp_11x6,apcsp,Sport,11.0,6.0,matched,11x6-PERF.PE0,11x6,,11.0,0.0,6.0,51,02/24/2026,,11x6-4-PERF.PE0[-4];11x6M-LH-PERF.PE0[M-LH],16,volume-1
+apcsp_11x7,apcsp,Sport,11.0,7.0,matched,11x7-PERF.PE0,11x7,,11.0,0.0,7.0,51,02/24/2026,,11x7E-3-PERF.PE0[E-3];11x7E-PERF.PE0[E];11x7SF-PERF.PE0[SF],16,volume-1
+apcsp_11x8,apcsp,Sport,11.0,8.0,matched,11x8-PERF.PE0,11x8,,11.0,0.0,8.0,51,02/24/2026,,11x8E-PERF.PE0[E];11x8F-PERF.PE0[F],16,volume-1
+apcsp_11x9,apcsp,Sport,11.0,9.0,matched,11x9-PERF.PE0,11x9,,11.0,0.0,9.0,51,02/24/2026,,11x9-4-PERF.PE0[-4],16,volume-1
+apcsp_14x13,apcsp,Sport,14.0,13.0,matched,14x13-PERF.PE0,14x13,,14.0,0.0,13.0,51,02/24/2026,,14x13M-PERF.PE0[M];14x13N-PERF.PE0[N],16,volume-1
+apcsp_4.2x2,apcsp,Sport,4.2,2.0,matched,42x2-PERF.PE0,4.2x2,,4.18,-0.02,2.0,51,02/24/2026,,,14,volume-2
+apcsp_7x6,apcsp,Sport,7.0,6.0,matched,7x6-PERF.PE0,7x6,,7.0,0.0,6.0,51,02/24/2026,,7x6E-PERF.PE0[E];7x6F-PERF.PE0[F];7x6SF-PERF.PE0[SF];7x6W-PERF.PE0[W],16,volume-1
+apcsp_7x9,apcsp,Sport,7.0,9.0,matched,7x9-PERF.PE0,7x9,,7.0,0.0,9.0,51,02/24/2026,,7x9E-PERF.PE0[E],16,volume-1
+apcsp_8x10,apcsp,Sport,8.0,10.0,matched,8x10-PERF.PE0,8x10,,8.0,0.0,10.0,51,02/24/2026,,8x10E-PERF.PE0[E],16,volume-1
+apcsp_8x4,apcsp,Sport,8.0,4.0,matched,8x4-PERF.PE0,8x4,,8.0,0.0,4.0,51,02/24/2026,,8x4E-PERF.PE0[E];8x4F-PERF.PE0[F],16,volume-1
+apcsp_8x5,apcsp,Sport,8.0,5.0,matched,8x5-PERF.PE0,8x5,,8.0,0.0,5.0,51,02/24/2026,,,16,volume-1
+apcsp_8x6,apcsp,Sport,8.0,6.0,matched,8x6-PERF.PE0,8x6,,8.0,0.0,6.0,51,02/24/2026,,8x6E-PERF.PE0[E];8x6SF-PERF.PE0[SF],16,volume-1
+apcsp_8x7,apcsp,Sport,8.0,7.0,matched,8x7-PERF.PE0,8x7,,8.0,0.0,7.0,51,02/24/2026,,,16,volume-1
+apcsp_8x8,apcsp,Sport,8.0,8.0,matched,8x8-PERF.PE0,8x8,,8.0,0.0,8.0,51,02/24/2026,,8x8E-PERF.PE0[E],16,volume-1
+apcsp_8x9,apcsp,Sport,8.0,9.0,matched,8x9-PERF.PE0,8x9,,8.0,0.0,9.0,51,02/24/2026,,,16,volume-1
+apcsp_9x10,apcsp,Sport,9.0,10.0,matched,9x10-PERF.PE0,9x10,,9.0,0.0,10.0,51,02/24/2026,,,16,volume-1
+apcsp_9x6,apcsp,Sport,9.0,6.0,matched,9x6-PERF.PE0,9x6,,9.0,0.0,5.9969,51,02/24/2026,,9x6-4-PERF.PE0[-4];9x6E-PERF.PE0[E];9x6N-PERF.PE0[N];9x6SF-PERF.PE0[SF],35,volume-1|volume-2
+apcsp_9x7,apcsp,Sport,9.0,7.0,matched,9x7-PERF.PE0,9x7,,9.0,0.0,7.0,51,02/24/2026,,,16,volume-1
+apcsp_9x8,apcsp,Sport,9.0,8.0,matched,9x8-PERF.PE0,9x8,,9.0,0.0,8.0,51,02/24/2026,,9x8E-3-PERF.PE0[E-3],16,volume-1
+apcsp_9x9,apcsp,Sport,9.0,9.0,matched,9x9-PERF.PE0,9x9,,9.0,0.0,9.0,51,02/24/2026,,9x9E-PERF.PE0[E],16,volume-1
+apc29ff_9x4,apc29ff,29 Free Flight,9.0,4.0,unmatched,,,,,,,,,系列在 APC Nomenclature Rev 6 里无代码（Free Flight）,9x4-PERF.PE0[];9x4M-LH-PERF.PE0[M-LH],16,volume-1
+apc29ff_9x5,apc29ff,29 Free Flight,9.0,5.0,unmatched,,,,,,,,,系列在 APC Nomenclature Rev 6 里无代码（Free Flight）,9x5-PERF.PE0[];9x5F-PERF.PE0[F];9x5M-JK-PERF.PE0[M-JK],16,volume-1
+apccf_7.4x8.25,apccf,Carbon Fiber,7.4,8.25,unmatched,,,,,,,,,PE0 里无此尺寸,,16,volume-1
+apccf_7.8x6,apccf,Carbon Fiber,7.8,6.0,unmatched,,,,,,,,,该系列无此尺寸；只有其它后缀/修饰符版本,78x6-PERF.PE0[],16,volume-1
+apccf_7.8x7,apccf,Carbon Fiber,7.8,7.0,unmatched,,,,,,,,,该系列无此尺寸；只有其它后缀/修饰符版本,78x7-PERF.PE0[],16,volume-1
+apcff_4.2x4,apcff,Free Flight,4.2,4.0,unmatched,,,,,,,,,系列在 APC Nomenclature Rev 6 里无代码（Free Flight）,42x4-PERF.PE0[],18,volume-2
+apcff_9x4,apcff,Free Flight,9.0,4.0,unmatched,,,,,,,,,系列在 APC Nomenclature Rev 6 里无代码（Free Flight）,9x4-PERF.PE0[];9x4M-LH-PERF.PE0[M-LH],21,volume-2

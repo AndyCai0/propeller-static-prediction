@@ -1,0 +1,32 @@
+{
+ "cq": {
+  "n_placebo_below_true_cR": 0,
+  "n_placebo_below_true_sigma": 0,
+  "placebo_median_p05": 10.198078567426677,
+  "placebo_median_range": [
+   10.111095263498711,
+   11.153325544696598
+  ],
+  "placebo_paired_diff_range": [
+   -0.37425254046815326,
+   0.08994751761407649
+  ],
+  "true_cR_PE0": 6.583461252842058,
+  "true_sigma_PE0": 9.319300624134126
+ },
+ "ct": {
+  "n_placebo_below_true_cR": 0,
+  "n_placebo_below_true_sigma": 7,
+  "placebo_median_p05": 5.448366273061868,
+  "placebo_median_range": [
+   5.3231369975097795,
+   7.289005225238181
+  ],
+  "placebo_paired_diff_range": [
+   -0.12603792358144306,
+   0.30566690993555423
+  ],
+  "true_cR_PE0": 5.161541938905279,
+  "true_sigma_PE0": 6.047871949138463
+ }
+}

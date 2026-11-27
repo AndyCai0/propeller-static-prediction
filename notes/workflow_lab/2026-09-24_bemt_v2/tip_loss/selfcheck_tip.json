@@ -1,0 +1,233 @@
+{
+ "n_fail": 0,
+ "checks": [
+  {
+   "name": "v2_4p full_fit 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p full_fit {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 1 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 1 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 2 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 2 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 3 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 3 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 4 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 4 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 5 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "v2_4p 第 5 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q full_fit 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q full_fit {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 1 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 1 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 2 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 2 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 3 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 3 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 4 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 4 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 5 折 评估设置：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 第 5 折 {'n_grid': 32, 'n_bisect': 36}：TBatch（prandtl，k = 1）与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "detail 输出（φ、dT/dr、F、迎角、W、Re、cl、cd 等 12 项）逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "默认参数：TBatch 与 bemt_v2.Batch 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "chord（e = 0）与 prandtl 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "shen（g = 1e8，F1 = 1）与 prandtl 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all5_q 参数下 chord（e = 0）、shen（g = 1e8）与 prandtl 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "none + 关叶根损失 与 bemt_v2 Options(tip_loss=False) 逐位相同",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "k = 1e6 与 none 接近（CT 最大相对差 < 1e-3）",
+   "ok": true,
+   "detail": "最大相对差 0.00e+00"
+  },
+  {
+   "name": "CT 随 k 单调不减的行占比（只记录）",
+   "ok": true,
+   "detail": "0.658；CT/CT(none)：k=0.25: 中位 0.9321（0.8206 到 1.0133）；k=0.5: 中位 0.9742（0.9067 到 1.0243）；k=1.0: 中位 0.9929（0.9610 到 1.0176）；k=2.0: 中位 0.9986（0.9876 到 1.0089）；k=4.0: 中位 0.9997（0.9969 到 1.0018）"
+  },
+  {
+   "name": "shen g = 0.1 的 CT/CT(none)（只记录）",
+   "ok": true,
+   "detail": "中位 0.5762（0.5108 到 0.6497）"
+  },
+  {
+   "name": "shen g = 0.3 的 CT/CT(none)（只记录）",
+   "ok": true,
+   "detail": "中位 0.7686（0.6977 到 0.8194）"
+  },
+  {
+   "name": "shen g = 1.0 的 CT/CT(none)（只记录）",
+   "ok": true,
+   "detail": "中位 0.9249（0.8839 到 0.9434）"
+  },
+  {
+   "name": "shen g = 3.0 的 CT/CT(none)（只记录）",
+   "ok": true,
+   "detail": "中位 0.9784（0.9436 到 0.9975）"
+  }
+ ],
+ "magnitude": {
+  "k=0.25": {
+   "CT_over_none_median": 0.9320824181086982,
+   "min": 0.8205764254023773,
+   "max": 1.013326459593296
+  },
+  "k=0.5": {
+   "CT_over_none_median": 0.9742013657111248,
+   "min": 0.9066962087087719,
+   "max": 1.0242519165476471
+  },
+  "k=1.0": {
+   "CT_over_none_median": 0.9929158134439628,
+   "min": 0.9610463118359246,
+   "max": 1.017619727248863
+  },
+  "k=2.0": {
+   "CT_over_none_median": 0.9986230253403118,
+   "min": 0.9875863423055201,
+   "max": 1.0089261867229633
+  },
+  "k=4.0": {
+   "CT_over_none_median": 0.9997330067332764,
+   "min": 0.9968613001637724,
+   "max": 1.0017832060676461
+  },
+  "shen_g=0.1": {
+   "CT_over_none_median": 0.5761836949839507,
+   "min": 0.5108335028573264,
+   "max": 0.6496569833438192
+  },
+  "shen_g=0.3": {
+   "CT_over_none_median": 0.7686313256302492,
+   "min": 0.6977284443944912,
+   "max": 0.8194323055869126
+  },
+  "shen_g=1.0": {
+   "CT_over_none_median": 0.9248995604571378,
+   "min": 0.88390386041781,
+   "max": 0.9434107874103383
+  },
+  "shen_g=3.0": {
+   "CT_over_none_median": 0.9784336349269361,
+   "min": 0.9435658849961475,
+   "max": 0.9974817694381309
+  }
+ },
+ "tip_cr_ref": 0.069960917721519
+}

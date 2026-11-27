@@ -1,0 +1,100 @@
+r0 一对一 76 支；UIUC 实测几何对上主清单 115 支
+PE0 r/R 起点范围 0.000–0.000，终点 1.000–1.000；站位数 51–51
+交集（有 UIUC 实测几何）31 支：{"apce": 12, "apcsf": 7, "apcsp": 12}
+across_props: {
+ "sigma": {
+  "n": 31,
+  "median_rel_err": 0.03513706141140712,
+  "median_abs_rel_err": 0.03513706141140712,
+  "p90_abs_rel_err": 0.05095268185733283,
+  "max_abs_rel_err": 0.05513984463362202,
+  "spearman": 0.9133064516129032,
+  "spearman_p": 7.768190738419654e-13,
+  "pearson": 0.9924713329983121,
+  "pearson_p": 5.2925414773384675e-28,
+  "range_pe0": [
+   0.06817987310222208,
+   0.1006676245146721
+  ],
+  "range_meas": [
+   0.0646169068953095,
+   0.09816676889908103
+  ]
+ },
+ "cR075": {
+  "n": 31,
+  "median_rel_err": 0.031111616477470128,
+  "median_abs_rel_err": 0.031111616477470128,
+  "p90_abs_rel_err": 0.049607052444096994,
+  "max_abs_rel_err": 0.05577282635624918,
+  "spearman": 0.9641343456583054,
+  "spearman_p": 2.9897085300787032e-18,
+  "pearson": 0.997584008202506,
+  "pearson_p": 3.803538868871357e-35,
+  "range_pe0": [
+   0.10768882828833741,
+   0.20341517615176152
+  ],
+  "range_meas": [
+   0.102,
+   0.202
+  ]
+ },
+ "beta075_twist_vs_beta": {
+  "n": 31,
+  "median_rel_err": -0.011446334488904591,
+  "median_abs_rel_err": 0.03593417167007497,
+  "p90_abs_rel_err": 0.12294962057608752,
+  "max_abs_rel_err": 0.17828971106563618,
+  "spearman": 0.9491935483870969,
+  "spearman_p": 4.2348323663526033e-16,
+  "pearson": 0.949201726304127,
+  "pearson_p": 4.225182400457917e-16,
+  "range_pe0": [
+   8.34351568088033,
+   22.543857300613496
+  ],
+  "range_meas": [
+   7.43,
+   22.25
+  ]
+ }
+}
+per_station_median: {"0.15": {"median_rel_err": 0.029218132411067046, "median_abs_rel_err": 0.060558339298496924, "n": 31}, "0.20": {"median_rel_err": 0.06603243832629152, "median_abs_rel_err": 0.06918530520235301, "n": 31}, "0.25": {"median_rel_err": 0.04829687943460405, "median_abs_rel_err": 0.04829687943460405, "n": 31}, "0.30": {"median_rel_err": 0.03684787954450882, "median_abs_rel_err": 0.037257816787979445, "n": 31}, "0.35": {"median_rel_err": 0.02757687032316904, "median_abs_rel_err": 0.028884021171589856, "n": 31}, "0.40": {"median_rel_err": 0.0270437318194449, "median_abs_rel_err": 0.0270437318194449, "n": 31}, "0.45": {"median_rel_err": 0.024572328162992384, "median_abs_rel_err": 0.024572328162992384, "n": 31}, "0.50": {"median_rel_err": 0.0241607761607761, "median_abs_rel_err": 0.0241607761607761, "n": 31}, "0.55": {"median_rel_err": 0.023421953281240287, "median_abs_rel_err": 0.023421953281240287, "n": 31}, "0.60": {"median_rel_err": 0.023572360508021844, "median_abs_rel_err": 0.023572360508021844, "n": 31}, "0.65": {"median_rel_err": 0.02437762073515286, "median_abs_rel_err": 0.02437762073515286, "n": 31}, "0.70": {"median_rel_err": 0.026666553977595545, "median_abs_rel_err": 0.026666553977595545, "n": 31}, "0.75": {"median_rel_err": 0.031111616477470128, "median_abs_rel_err": 0.031111616477470128, "n": 31}, "0.80": {"median_rel_err": 0.04178077908028286, "median_abs_rel_err": 0.04178077908028286, "n": 31}, "0.85": {"median_rel_err": 0.05515571295150589, "median_abs_rel_err": 0.05515571295150589, "n": 31}, "0.90": {"median_rel_err": 0.07726313594812123, "median_abs_rel_err": 0.07726313594812123, "n": 31}, "0.95": {"median_rel_err": 0.21155550865344022, "median_abs_rel_err": 0.21155550865344022, "n": 31}, "1.00": {"median_rel_err": -0.9202797202797203, "median_abs_rel_err": 0.9202797202797203, "n": 31}}
+per_prop_summary: {
+ "chord_median_abs_rel_err__median_over_props": 0.033381536917602844,
+ "chord_median_abs_rel_err__max_over_props": 0.05515636232150388,
+ "chord_spearman__median_over_props": 0.9948352415922682,
+ "chord_spearman__min_over_props": 0.7331398792130198,
+ "chord_median_abs_rel_err_lt095__median_over_props": 0.031317146257389,
+ "chord_spearman_lt095__median_over_props": 0.9926373062676035,
+ "twist_median_abs_diff_deg__median_over_props": 1.12748643501617,
+ "twist_median_diff_deg__median_over_props": -0.444660205932907
+}
+by_family: {
+ "apce": {
+  "n": 12,
+  "sigma_median_rel_err": 0.04717578273232664,
+  "sigma_spearman": 0.8671328671328673,
+  "cR075_median_rel_err": 0.0385429879903005,
+  "cR075_spearman": 0.9542312675698356,
+  "chord_median_abs_rel_err__median": 0.04020902678665025
+ },
+ "apcsf": {
+  "n": 7,
+  "sigma_median_rel_err": 0.03149598705032502,
+  "sigma_spearman": -0.25,
+  "cR075_median_rel_err": 0.019483562617388532,
+  "cR075_spearman": -0.3982272035664784,
+  "chord_median_abs_rel_err__median": 0.02575568950135388
+ },
+ "apcsp": {
+  "n": 12,
+  "sigma_median_rel_err": 0.03243449950323096,
+  "sigma_spearman": 0.4755244755244756,
+  "cR075_median_rel_err": 0.037014110120995224,
+  "cR075_spearman": 0.7069818238507498,
+  "chord_median_abs_rel_err__median": 0.03293099408823877
+ }
+}
+P1: {"spearman_sigma_ge_0.7": true, "cR075_median_abs_rel_err_le_0.15": true, "pass": true}

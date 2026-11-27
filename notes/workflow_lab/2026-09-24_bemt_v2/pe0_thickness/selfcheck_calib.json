@@ -1,0 +1,24 @@
+{
+ "compared_keys": [
+  "uncalibrated",
+  "full_fit",
+  "folds",
+  "cv_held_out",
+  "held_out_structure"
+ ],
+ "n_differences": 0,
+ "differences": [],
+ "props_csv_cells_different": 0,
+ "params_new": {
+  "cl_scale": 1.1039169988883777,
+  "cd_scale": 1.219801459646379,
+  "CDmax": 2.4997537304283917
+ },
+ "params_old": {
+  "cl_scale": 1.1039169988883777,
+  "cd_scale": 1.219801459646379,
+  "CDmax": 2.4997537304283917
+ },
+ "ct_median_new": 0.10029761089053892,
+ "ct_median_old": 0.10029761089053892
+}

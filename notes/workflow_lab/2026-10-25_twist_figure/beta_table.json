@@ -1,0 +1,433 @@
+{
+ "11x5": {
+  "rows": [
+   {
+    "r_R": 0.15,
+    "beta_merged": null,
+    "beta_uiuc": 27.64,
+    "beta_pe0": 20.561664285714286,
+    "reliable": false,
+    "beta_range_deg": null,
+    "beta_front": null,
+    "beta_back": null
+   },
+   {
+    "r_R": 0.2,
+    "beta_merged": 24.399250000000002,
+    "beta_uiuc": 30.17,
+    "beta_pe0": 27.307657142857142,
+    "reliable": false,
+    "beta_range_deg": 6.384499999999999,
+    "beta_front": null,
+    "beta_back": 24.39922526978595
+   },
+   {
+    "r_R": 0.25,
+    "beta_merged": 31.37735,
+    "beta_uiuc": 31.5,
+    "beta_pe0": 28.84095,
+    "reliable": true,
+    "beta_range_deg": 1.8654999999999973,
+    "beta_front": 32.0587211214789,
+    "beta_back": 30.872753468535468
+   },
+   {
+    "r_R": 0.3,
+    "beta_merged": 28.56545,
+    "beta_uiuc": 29.54,
+    "beta_pe0": 26.29480985915493,
+    "reliable": true,
+    "beta_range_deg": 1.4091999999999985,
+    "beta_front": 29.025285172221537,
+    "beta_back": 28.0099486805737
+   },
+   {
+    "r_R": 0.35,
+    "beta_merged": 25.9738,
+    "beta_uiuc": 26.43,
+    "beta_pe0": 23.76195806451613,
+    "reliable": true,
+    "beta_range_deg": 0.42969999999999686,
+    "beta_front": 26.03433267220165,
+    "beta_back": 25.973796901819604
+   },
+   {
+    "r_R": 0.4,
+    "beta_merged": 23.493499999999997,
+    "beta_uiuc": 23.57,
+    "beta_pe0": 21.388871990558616,
+    "reliable": true,
+    "beta_range_deg": 0.4217000000000013,
+    "beta_front": 23.51985288474917,
+    "beta_back": 23.324827630075745
+   },
+   {
+    "r_R": 0.45,
+    "beta_merged": 21.1246,
+    "beta_uiuc": 21.03,
+    "beta_pe0": 19.29857537372148,
+    "reliable": true,
+    "beta_range_deg": 1.1563999999999979,
+    "beta_front": 21.288033790205645,
+    "beta_back": 20.63544992556855
+   },
+   {
+    "r_R": 0.5,
+    "beta_merged": 19.09565,
+    "beta_uiuc": 18.92,
+    "beta_pe0": 17.586791109362707,
+    "reliable": true,
+    "beta_range_deg": 0.7804000000000002,
+    "beta_front": 19.09568080119227,
+    "beta_back": 19.079189605273804
+   },
+   {
+    "r_R": 0.55,
+    "beta_merged": 17.327849999999998,
+    "beta_uiuc": 17.14,
+    "beta_pe0": 16.16728787401575,
+    "reliable": true,
+    "beta_range_deg": 0.6367999999999974,
+    "beta_front": 17.550058587506683,
+    "beta_back": 17.3090871282642
+   },
+   {
+    "r_R": 0.6,
+    "beta_merged": 16.31335,
+    "beta_uiuc": 15.69,
+    "beta_pe0": 14.96806191974823,
+    "reliable": true,
+    "beta_range_deg": 0.6555,
+    "beta_front": 16.362394879751406,
+    "beta_back": 16.190411181614238
+   },
+   {
+    "r_R": 0.65,
+    "beta_merged": 15.0218,
+    "beta_uiuc": 14.44,
+    "beta_pe0": 13.935870495672699,
+    "reliable": true,
+    "beta_range_deg": 0.6196999999999999,
+    "beta_front": 15.244543443236653,
+    "beta_back": 14.830259111722816
+   },
+   {
+    "r_R": 0.7,
+    "beta_merged": 14.3328,
+    "beta_uiuc": 13.29,
+    "beta_pe0": 13.038856490952007,
+    "reliable": true,
+    "beta_range_deg": 0.7451000000000008,
+    "beta_front": 14.012805609279898,
+    "beta_back": 14.395244940656866
+   },
+   {
+    "r_R": 0.75,
+    "beta_merged": 13.05505,
+    "beta_uiuc": 12.44,
+    "beta_pe0": 12.245842677165355,
+    "reliable": true,
+    "beta_range_deg": 1.3602000000000007,
+    "beta_front": 12.396112296233852,
+    "beta_back": 13.108149351829239
+   },
+   {
+    "r_R": 0.8,
+    "beta_merged": 11.7233,
+    "beta_uiuc": 11.32,
+    "beta_pe0": 11.534864988198269,
+    "reliable": true,
+    "beta_range_deg": 1.158199999999999,
+    "beta_front": 11.430863947164701,
+    "beta_back": 11.878053059632133
+   },
+   {
+    "r_R": 0.85,
+    "beta_merged": 10.72035,
+    "beta_uiuc": 10.27,
+    "beta_pe0": 10.886354803149606,
+    "reliable": true,
+    "beta_range_deg": 1.7075399999999998,
+    "beta_front": 10.251891133235127,
+    "beta_back": 11.19650008690591
+   },
+   {
+    "r_R": 0.9,
+    "beta_merged": 9.44837,
+    "beta_uiuc": 9.07,
+    "beta_pe0": 10.424837293469709,
+    "reliable": false,
+    "beta_range_deg": 2.4826099999999993,
+    "beta_front": 9.031266114181898,
+    "beta_back": 10.450900693417474
+   },
+   {
+    "r_R": 0.95,
+    "beta_merged": 9.16033,
+    "beta_uiuc": 7.28,
+    "beta_pe0": 10.393045454545454,
+    "reliable": false,
+    "beta_range_deg": 2.6019000000000005,
+    "beta_front": 9.160331012376385,
+    "beta_back": 9.596141740408878
+   },
+   {
+    "r_R": 1.0,
+    "beta_merged": null,
+    "beta_uiuc": 5.42,
+    "beta_pe0": 7.0112,
+    "reliable": false,
+    "beta_range_deg": null,
+    "beta_front": null,
+    "beta_back": null
+   }
+  ],
+  "summary_vs_uiuc": {
+   "n_stations": 11,
+   "cR_median_abs_relerr": 0.0287267080745341,
+   "cR_max_abs_relerr": 0.09437155963302743,
+   "beta_median_abs_diff_deg": 0.45035000000000025,
+   "beta_max_abs_diff_deg": 1.0428000000000015,
+   "pass_cR": true,
+   "pass_beta": true
+  },
+  "summary_vs_pe0": {
+   "n_stations": 11,
+   "cR_median_abs_relerr": 0.009045999642956392,
+   "cR_max_abs_relerr": 0.012367425200267339,
+   "beta_median_abs_diff_deg": 1.2939435090479936,
+   "beta_max_abs_diff_deg": 2.2118419354838714,
+   "pass_cR": true,
+   "pass_beta": true
+  },
+  "blade_A_vs_B": {
+   "cR_median_abs_relerr": 0.00777201,
+   "beta_median_abs_diff_deg": 0.620181,
+   "beta_max_abs_diff_deg": 1.25407,
+   "n_stations": 11,
+   "n_expected_stations": 11,
+   "pass_beta_all_stations": true
+  },
+  "pe0_vs_uiuc": {
+   "cR_median_abs_relerr": 0.03877827095423646,
+   "beta_median_abs_diff_deg": 0.7219380802517694
+  },
+  "sides": {
+   "front": {
+    "beta_max_abs_diff_deg": 0.8045434432366534,
+    "beta_median_abs_diff_deg": 0.2580337902056442,
+    "cR_max_abs_relerr": 0.08724415843074937,
+    "cR_median_abs_relerr": 0.026053381572661318,
+    "n_stations": 11,
+    "pass_beta": true,
+    "pass_cR": true
+   },
+   "back": {
+    "beta_max_abs_diff_deg": 1.105244940656867,
+    "beta_median_abs_diff_deg": 0.4562030981803957,
+    "cR_max_abs_relerr": 0.0980221661917656,
+    "cR_median_abs_relerr": 0.029395234454991172,
+    "n_stations": 11,
+    "pass_beta": true,
+    "pass_cR": true
+   }
+  }
+ },
+ "11x9_1004": {
+  "rows": [
+   {
+    "r_R": 0.15,
+    "beta_mean": 33.4161,
+    "beta_A": 32.974,
+    "beta_B": 33.8582,
+    "beta_uiuc": 36.2,
+    "beta_pe0": 29.52016785714286,
+    "reliable": true
+   },
+   {
+    "r_R": 0.2,
+    "beta_mean": 41.775,
+    "beta_A": 41.257,
+    "beta_B": 42.293,
+    "beta_uiuc": 42.16,
+    "beta_pe0": 39.58295714285714,
+    "reliable": true
+   },
+   {
+    "r_R": 0.25,
+    "beta_mean": 44.5627,
+    "beta_A": 44.8321,
+    "beta_B": 44.2934,
+    "beta_uiuc": 45.18,
+    "beta_pe0": 42.373535714285715,
+    "reliable": true
+   },
+   {
+    "r_R": 0.3,
+    "beta_mean": 40.7135,
+    "beta_A": 41.5746,
+    "beta_B": 39.8524,
+    "beta_uiuc": 43.27,
+    "beta_pe0": 39.68216408450704,
+    "reliable": false
+   },
+   {
+    "r_R": 0.35,
+    "beta_mean": 37.7214,
+    "beta_A": 38.8257,
+    "beta_B": 36.6172,
+    "beta_uiuc": 39.74,
+    "beta_pe0": 36.83493493312353,
+    "reliable": false
+   },
+   {
+    "r_R": 0.4,
+    "beta_mean": 34.9425,
+    "beta_A": 35.6713,
+    "beta_B": 34.2137,
+    "beta_uiuc": 36.31,
+    "beta_pe0": 34.05545869394178,
+    "reliable": true
+   },
+   {
+    "r_R": 0.45,
+    "beta_mean": 32.0975,
+    "beta_A": 32.3997,
+    "beta_B": 31.7952,
+    "beta_uiuc": 33.07,
+    "beta_pe0": 31.307424232887488,
+    "reliable": true
+   },
+   {
+    "r_R": 0.5,
+    "beta_mean": 29.5837,
+    "beta_A": 29.9408,
+    "beta_B": 29.2266,
+    "beta_uiuc": 30.2,
+    "beta_pe0": 28.748804799370575,
+    "reliable": true
+   },
+   {
+    "r_R": 0.55,
+    "beta_mean": 27.1145,
+    "beta_A": 27.7733,
+    "beta_B": 26.4557,
+    "beta_uiuc": 27.7,
+    "beta_pe0": 26.569419999999997,
+    "reliable": true
+   },
+   {
+    "r_R": 0.6,
+    "beta_mean": 24.5024,
+    "beta_A": 25.2394,
+    "beta_B": 23.7655,
+    "beta_uiuc": 25.55,
+    "beta_pe0": 24.696288906372935,
+    "reliable": true
+   },
+   {
+    "r_R": 0.65,
+    "beta_mean": 22.5171,
+    "beta_A": 22.389,
+    "beta_B": 22.6453,
+    "beta_uiuc": 23.63,
+    "beta_pe0": 23.06204657749803,
+    "reliable": true
+   },
+   {
+    "r_R": 0.7,
+    "beta_mean": 20.3222,
+    "beta_A": 20.8503,
+    "beta_B": 19.7941,
+    "beta_uiuc": 21.85,
+    "beta_pe0": 21.628518253343824,
+    "reliable": true
+   },
+   {
+    "r_R": 0.75,
+    "beta_mean": 19.241,
+    "beta_A": 19.2588,
+    "beta_B": 19.2232,
+    "beta_uiuc": 20.18,
+    "beta_pe0": 20.354591496062994,
+    "reliable": true
+   },
+   {
+    "r_R": 0.8,
+    "beta_mean": 17.9048,
+    "beta_A": 17.9516,
+    "beta_B": 17.858,
+    "beta_uiuc": 18.93,
+    "beta_pe0": 19.21124783634933,
+    "reliable": true
+   },
+   {
+    "r_R": 0.85,
+    "beta_mean": 15.7673,
+    "beta_A": 15.2945,
+    "beta_B": 16.2402,
+    "beta_uiuc": 17.71,
+    "beta_pe0": 18.172928897637796,
+    "reliable": true
+   },
+   {
+    "r_R": 0.9,
+    "beta_mean": 14.3124,
+    "beta_A": 13.9278,
+    "beta_B": 14.697,
+    "beta_uiuc": 16.88,
+    "beta_pe0": 17.358536191974824,
+    "reliable": true
+   },
+   {
+    "r_R": 0.95,
+    "beta_mean": 12.8557,
+    "beta_A": 12.132,
+    "beta_B": 13.5794,
+    "beta_uiuc": 15.31,
+    "beta_pe0": 16.816338181818182,
+    "reliable": true
+   },
+   {
+    "r_R": 1,
+    "beta_mean": null,
+    "beta_A": null,
+    "beta_B": null,
+    "beta_uiuc": 13.67,
+    "beta_pe0": 12.4824,
+    "reliable": false
+   }
+  ],
+  "summary_vs_uiuc": {
+   "n_stations": 11,
+   "cR_median_abs_relerr": 0.028358024691357942,
+   "cR_max_abs_relerr": 0.06896396396396393,
+   "beta_median_abs_diff_deg": 1.0475999999999992,
+   "beta_max_abs_diff_deg": 2.0185999999999993,
+   "pass_cR": true,
+   "pass_beta": true
+  },
+  "summary_vs_pe0": {
+   "n_stations": 11,
+   "cR_median_abs_relerr": 0.004270350441970235,
+   "cR_max_abs_relerr": 0.007728113707937596,
+   "beta_median_abs_diff_deg": 0.8864650668764753,
+   "beta_max_abs_diff_deg": 2.4056288976377953,
+   "pass_cR": true,
+   "pass_beta": true
+  },
+  "blade_A_vs_B": {
+   "cR_median_abs_relerr": 0.010680727371053812,
+   "beta_median_abs_diff_deg": 0.9457000000000022,
+   "beta_max_abs_diff_deg": 2.208500000000001,
+   "n_stations": 11,
+   "n_expected_stations": 11,
+   "pass_beta_all_stations": false
+  },
+  "pe0_vs_uiuc": {
+   "cR_median_abs_relerr": 0.03323293252482877,
+   "beta_median_abs_diff_deg": 0.8537110936270658
+  },
+  "n_reliable": 10
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "uiuc": "notes/datasets/UIUC_propDB/UIUC-propDB/volume-1/data/apcsp_11x9_geom.txt",
+ "airfoil": "sym12",
+ "face": "flat",
+ "R_mm": 139.7,
+ "hub_mid_mm": 106.0,
+ "support_r_mm": 25.0,
+ "support_h_mm": 100.0,
+ "stations": [
+  {
+   "r_R": 0.15,
+   "c_R": 0.167,
+   "beta_deg": 36.2
+  },
+  {
+   "r_R": 0.2,
+   "c_R": 0.165,
+   "beta_deg": 42.16
+  },
+  {
+   "r_R": 0.25,
+   "c_R": 0.167,
+   "beta_deg": 45.18
+  },
+  {
+   "r_R": 0.3,
+   "c_R": 0.164,
+   "beta_deg": 43.27
+  },
+  {
+   "r_R": 0.35,
+   "c_R": 0.161,
+   "beta_deg": 39.74
+  },
+  {
+   "r_R": 0.4,
+   "c_R": 0.161,
+   "beta_deg": 36.31
+  },
+  {
+   "r_R": 0.45,
+   "c_R": 0.161,
+   "beta_deg": 33.07
+  },
+  {
+   "r_R": 0.5,
+   "c_R": 0.162,
+   "beta_deg": 30.2
+  },
+  {
+   "r_R": 0.55,
+   "c_R": 0.163,
+   "beta_deg": 27.7
+  },
+  {
+   "r_R": 0.6,
+   "c_R": 0.162,
+   "beta_deg": 25.55
+  },
+  {
+   "r_R": 0.65,
+   "c_R": 0.159,
+   "beta_deg": 23.63
+  },
+  {
+   "r_R": 0.7,
+   "c_R": 0.153,
+   "beta_deg": 21.85
+  },
+  {
+   "r_R": 0.75,
+   "c_R": 0.144,
+   "beta_deg": 20.18
+  },
+  {
+   "r_R": 0.8,
+   "c_R": 0.13,
+   "beta_deg": 18.93
+  },
+  {
+   "r_R": 0.85,
+   "c_R": 0.111,
+   "beta_deg": 17.71
+  },
+  {
+   "r_R": 0.9,
+   "c_R": 0.085,
+   "beta_deg": 16.88
+  },
+  {
+   "r_R": 0.95,
+   "c_R": 0.052,
+   "beta_deg": 15.31
+  },
+  {
+   "r_R": 1.0,
+   "c_R": 0.019,
+   "beta_deg": 13.67
+  }
+ ],
+ "thickness_rows": null,
+ "cameras": {
+  "n": 188,
+  "elevations": "20,32,44,56,70",
+  "per_ring": 36,
+  "dist_mm": 400.0
+ }
+}

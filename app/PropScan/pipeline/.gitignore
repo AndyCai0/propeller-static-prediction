@@ -1,0 +1,5 @@
+.venv/
+selftest_out*/
+selftest_out_full.log
+__pycache__/
+.build/

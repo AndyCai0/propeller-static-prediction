@@ -1,0 +1,2101 @@
+{
+ "maxthick_eq_chord_x_ratio": {
+  "files": 453,
+  "stations_chord_gt_0p02in": 22508,
+  "max_abs_diff_in": 0.00015220999999998597,
+  "p99_abs_diff_in": 9.24943999999964e-05,
+  "max_rel_diff": 0.03462500000000001,
+  "n_abs_diff_gt_1e_4": 128
+ },
+ "airfoil_coords": {
+  "e63": {
+   "t": 0.04272435176178783,
+   "x_t": 0.22811975861060374,
+   "camber": 0.05384312479855502,
+   "x_camber": 0.5204146759892551,
+   "area": 0.02746899094228203
+  },
+  "clarky": {
+   "t": 0.11707107392952638,
+   "x_t": 0.28003041507204246,
+   "camber": 0.03433008502444183,
+   "x_camber": 0.42023169880075695,
+   "area": 0.08093706860901873
+  },
+  "naca4412": {
+   "t": 0.11999600540980018,
+   "x_t": 0.27721353881155186,
+   "camber": 0.03915129027062846,
+   "x_camber": 0.4086248342230633,
+   "area": 0.08234908830143486
+  }
+ },
+ "labels": {
+  "apce_10x5": {
+   "series": "Thin Electric",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.19,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.66,
+     "r_R": 0.732,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_10x7": {
+   "series": "Thin Electric",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.22000000000000003,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.66,
+     "r_R": 0.732,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_11x10": {
+   "series": "Thin Electric",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 1.15,
+     "r_R": 0.20909090909090908,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.03,
+     "r_R": 0.7327272727272728,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_11x5.5": {
+   "series": "Thin Electric",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 1.05,
+     "r_R": 0.19090909090909092,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.03,
+     "r_R": 0.7327272727272728,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_11x7": {
+   "series": "Thin Electric",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 1.05,
+     "r_R": 0.19090909090909092,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.03,
+     "r_R": 0.7327272727272728,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_11x8": {
+   "series": "Thin Electric",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 1.05,
+     "r_R": 0.19090909090909092,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.03,
+     "r_R": 0.7327272727272728,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_11x8.5": {
+   "series": "Thin Electric",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 1.08,
+     "r_R": 0.19636363636363638,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.03,
+     "r_R": 0.7327272727272728,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_12x10": {
+   "series": "Thin Electric",
+   "R_in": 6.0,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.18333333333333335,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.39,
+     "r_R": 0.7316666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_12x6": {
+   "series": "Thin Electric",
+   "R_in": 6.0,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.18333333333333335,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.39,
+     "r_R": 0.7316666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_12x8": {
+   "series": "Thin Electric",
+   "R_in": 6.0,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.18333333333333335,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.39,
+     "r_R": 0.7316666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_13x10": {
+   "series": "Thin Electric",
+   "R_in": 6.475,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.1698841698841699,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.76,
+     "r_R": 0.7351351351351352,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_13x65": {
+   "series": "Thin Electric",
+   "R_in": 6.475,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.1698841698841699,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.76,
+     "r_R": 0.7351351351351352,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_13x8": {
+   "series": "Thin Electric",
+   "R_in": 6.475,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.1698841698841699,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.76,
+     "r_R": 0.7351351351351352,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_14x10": {
+   "series": "Thin Electric",
+   "R_in": 7.0,
+   "labels": [
+    {
+     "station_in": 1.2,
+     "r_R": 0.17142857142857143,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.7314285714285714,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_14x12": {
+   "series": "Thin Electric",
+   "R_in": 7.0,
+   "labels": [
+    {
+     "station_in": 1.2,
+     "r_R": 0.17142857142857143,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.7314285714285714,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_14x7": {
+   "series": "Thin Electric",
+   "R_in": 7.0,
+   "labels": [
+    {
+     "station_in": 1.2,
+     "r_R": 0.17142857142857143,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.7314285714285714,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_14x85": {
+   "series": "Thin Electric",
+   "R_in": 7.0,
+   "labels": [
+    {
+     "station_in": 1.82,
+     "r_R": 0.26,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.7314285714285714,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_16x10": {
+   "series": "Thin Electric",
+   "R_in": 8.0,
+   "labels": [
+    {
+     "station_in": 1.4,
+     "r_R": 0.175,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_16x12": {
+   "series": "Thin Electric",
+   "R_in": 8.0,
+   "labels": [
+    {
+     "station_in": 1.5,
+     "r_R": 0.1875,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_16x8": {
+   "series": "Thin Electric",
+   "R_in": 8.0,
+   "labels": [
+    {
+     "station_in": 1.4,
+     "r_R": 0.175,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.12,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_17x12": {
+   "series": "Thin Electric",
+   "R_in": 8.475,
+   "labels": [
+    {
+     "station_in": 2.2,
+     "r_R": 0.2595870206489676,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.44,
+     "r_R": 0.6418879056047199,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_18x10": {
+   "series": "Thin Electric",
+   "R_in": 9.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.2222222222222222,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.76,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_18x12": {
+   "series": "Thin Electric",
+   "R_in": 9.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.2222222222222222,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.76,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_18x8": {
+   "series": "Thin Electric",
+   "R_in": 9.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.2222222222222222,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.76,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_19x12": {
+   "series": "Thin Electric",
+   "R_in": 9.5,
+   "labels": [
+    {
+     "station_in": 2.1,
+     "r_R": 0.2210526315789474,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 6.08,
+     "r_R": 0.64,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_20x10": {
+   "series": "Thin Electric",
+   "R_in": 10.0,
+   "labels": [
+    {
+     "station_in": 2.6,
+     "r_R": 0.26,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.76,
+     "r_R": 0.576,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_21x13": {
+   "series": "Thin Electric",
+   "R_in": 10.5,
+   "labels": [
+    {
+     "station_in": 2.73,
+     "r_R": 0.26,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.76,
+     "r_R": 0.5485714285714286,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_8x4": {
+   "series": "Thin Electric",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.2375,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.84,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_8x6": {
+   "series": "Thin Electric",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.2375,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.84,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_8x8": {
+   "series": "Thin Electric",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.2375,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.84,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_9x4.5": {
+   "series": "Thin Electric",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.2111111111111111,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.7466666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_9x6": {
+   "series": "Thin Electric",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 1.0,
+     "r_R": 0.2222222222222222,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.7466666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_9x7.5": {
+   "series": "Thin Electric",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 0.95,
+     "r_R": 0.2111111111111111,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.7466666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apce_9x9": {
+   "series": "Thin Electric",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 1.1,
+     "r_R": 0.24444444444444446,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.36,
+     "r_R": 0.7466666666666666,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_10x4.7": {
+   "series": "Slow Flyer",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 4.9,
+     "r_R": 0.9800000000000001,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.0,
+     "r_R": 1.0,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_10x7": {
+   "series": "Slow Flyer",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 4.9,
+     "r_R": 0.9800000000000001,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 5.0,
+     "r_R": 1.0,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_11x3.8": {
+   "series": "Slow Flyer",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_11x4.7": {
+   "series": "Slow Flyer",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_11x7": {
+   "series": "Slow Flyer",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_8x3.8": {
+   "series": "Slow Flyer",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 3.9,
+     "r_R": 0.975,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.0,
+     "r_R": 1.0,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_8x6": {
+   "series": "Slow Flyer",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_9x3.8": {
+   "series": "Slow Flyer",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 4.4,
+     "r_R": 0.9777777777777779,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.5,
+     "r_R": 1.0,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_9x4.7": {
+   "series": "Slow Flyer",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 4.4,
+     "r_R": 0.9777777777777779,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 4.5,
+     "r_R": 1.0,
+     "airfoil": "APC12",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_9x6": {
+   "series": "Slow Flyer",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsf_9x7.5": {
+   "series": "Slow Flyer",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "E63",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "E63",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x10": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x3": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x4": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x5": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x6": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x7": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x8": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_10x9": {
+   "series": "Sport",
+   "R_in": 5.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x3": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x4": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x5": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x6": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x7": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x8": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_11x9": {
+   "series": "Sport",
+   "R_in": 5.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.36363636363636365,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.5454545454545454,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_14x13": {
+   "series": "Sport",
+   "R_in": 7.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.2857142857142857,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.42857142857142855,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_4.2x2": {
+   "series": "Sport",
+   "R_in": 2.0915,
+   "labels": [
+    {
+     "station_in": 1.0,
+     "r_R": 0.4781257470714798,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 2.0,
+     "r_R": 0.9562514941429596,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_7x6": {
+   "series": "Sport",
+   "R_in": 3.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5714285714285714,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.8571428571428571,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_7x9": {
+   "series": "Sport",
+   "R_in": 3.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5714285714285714,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.8571428571428571,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x10": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x4": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x5": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x6": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x7": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x8": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_8x9": {
+   "series": "Sport",
+   "R_in": 4.0,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.5,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.75,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_9x10": {
+   "series": "Sport",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_9x6": {
+   "series": "Sport",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_9x7": {
+   "series": "Sport",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_9x8": {
+   "series": "Sport",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  },
+  "apcsp_9x9": {
+   "series": "Sport",
+   "R_in": 4.5,
+   "labels": [
+    {
+     "station_in": 2.0,
+     "r_R": 0.4444444444444444,
+     "airfoil": "CLARK-Y",
+     "note": "Transition Start, Airfoil 1"
+    },
+    {
+     "station_in": 3.0,
+     "r_R": 0.6666666666666666,
+     "airfoil": "CLARK-Y",
+     "note": "Transition End, Airfoil 2"
+    }
+   ]
+  }
+ },
+ "station_thickness": {
+  "all": {
+   "min": 0.0425,
+   "max": 0.39643,
+   "p01": 0.0425,
+   "p05": 0.0445,
+   "p50": 0.125775,
+   "p95": 0.28445499999999996,
+   "p99": 0.3617685000000001,
+   "frac_gt_0p24": 0.11907894736842105,
+   "frac_gt_0p30": 0.03289473684210526,
+   "frac_lt_0p04": 0.0
+  },
+  "Slow Flyer": {
+   "0.00-0.25": {
+    "n": 99,
+    "min": 0.05126,
+    "p50": 0.06316,
+    "max": 0.0693
+   },
+   "0.25-0.35": {
+    "n": 44,
+    "min": 0.04403,
+    "p50": 0.049825,
+    "max": 0.05465
+   },
+   "0.35-0.45": {
+    "n": 33,
+    "min": 0.0425,
+    "p50": 0.04459,
+    "max": 0.04656
+   },
+   "0.45-0.55": {
+    "n": 33,
+    "min": 0.0425,
+    "p50": 0.0445,
+    "max": 0.0445
+   },
+   "0.55-0.70": {
+    "n": 55,
+    "min": 0.0425,
+    "p50": 0.0445,
+    "max": 0.0445
+   },
+   "0.70-0.85": {
+    "n": 55,
+    "min": 0.0425,
+    "p50": 0.0445,
+    "max": 0.0445
+   },
+   "0.85-1.00": {
+    "n": 121,
+    "min": 0.0425,
+    "p50": 0.0445,
+    "max": 0.08952
+   }
+  },
+  "Sport": {
+   "0.00-0.25": {
+    "n": 279,
+    "min": 0.17704,
+    "p50": 0.28506,
+    "max": 0.39643
+   },
+   "0.25-0.35": {
+    "n": 124,
+    "min": 0.16547,
+    "p50": 0.227205,
+    "max": 0.30765
+   },
+   "0.35-0.45": {
+    "n": 93,
+    "min": 0.14867,
+    "p50": 0.18975,
+    "max": 0.24221
+   },
+   "0.45-0.55": {
+    "n": 93,
+    "min": 0.12677,
+    "p50": 0.16964,
+    "max": 0.21705
+   },
+   "0.55-0.70": {
+    "n": 155,
+    "min": 0.125,
+    "p50": 0.15303,
+    "max": 0.19758
+   },
+   "0.70-0.85": {
+    "n": 155,
+    "min": 0.125,
+    "p50": 0.13855,
+    "max": 0.17014
+   },
+   "0.85-1.00": {
+    "n": 341,
+    "min": 0.11065,
+    "p50": 0.12596,
+    "max": 0.14693
+   }
+  },
+  "Thin Electric": {
+   "0.00-0.25": {
+    "n": 306,
+    "min": 0.15106,
+    "p50": 0.21628,
+    "max": 0.29278
+   },
+   "0.25-0.35": {
+    "n": 136,
+    "min": 0.12024,
+    "p50": 0.143905,
+    "max": 0.17878
+   },
+   "0.35-0.45": {
+    "n": 102,
+    "min": 0.10691,
+    "p50": 0.12012500000000001,
+    "max": 0.13534
+   },
+   "0.45-0.55": {
+    "n": 102,
+    "min": 0.10396,
+    "p50": 0.11161499999999999,
+    "max": 0.12156
+   },
+   "0.55-0.70": {
+    "n": 170,
+    "min": 0.1002,
+    "p50": 0.10438,
+    "max": 0.11509
+   },
+   "0.70-0.85": {
+    "n": 170,
+    "min": 0.09818,
+    "p50": 0.100245,
+    "max": 0.10937
+   },
+   "0.85-1.00": {
+    "n": 374,
+    "min": 0.098,
+    "p50": 0.0997,
+    "max": 0.10456
+   }
+  }
+ },
+ "zhigh_test": {
+  "H0": {
+   "all": {
+    "n": 2781,
+    "median_abs": 0.008709999999999999,
+    "median": -0.008600000000000002,
+    "p90_abs": 0.046630000000000005
+   },
+   "Slow Flyer 0.15-0.35": {
+    "n": 93,
+    "median_err": -0.00169,
+    "median_abs": 0.00169,
+    "median_meas": 0.00645,
+    "median_pred": 0.00474
+   },
+   "Slow Flyer 0.35-0.55": {
+    "n": 80,
+    "median_err": -0.0009749999999999993,
+    "median_abs": 0.0009749999999999993,
+    "median_meas": 0.010624999999999999,
+    "median_pred": 0.00967
+   },
+   "Slow Flyer 0.55-0.75": {
+    "n": 88,
+    "median_err": -0.00081,
+    "median_abs": 0.00081,
+    "median_meas": 0.01685,
+    "median_pred": 0.01633
+   },
+   "Slow Flyer 0.75-0.97": {
+    "n": 121,
+    "median_err": -0.000700000000000001,
+    "median_abs": 0.000700000000000001,
+    "median_meas": 0.02346,
+    "median_pred": 0.02327
+   },
+   "Sport 0.15-0.35": {
+    "n": 250,
+    "median_err": -0.06686500000000001,
+    "median_abs": 0.06686500000000001,
+    "median_meas": 0.075625,
+    "median_pred": 0.00969
+   },
+   "Sport 0.35-0.55": {
+    "n": 270,
+    "median_err": -0.037385,
+    "median_abs": 0.037385,
+    "median_meas": 0.053075,
+    "median_pred": 0.014975
+   },
+   "Sport 0.55-0.75": {
+    "n": 269,
+    "median_err": -0.027190000000000006,
+    "median_abs": 0.027190000000000006,
+    "median_meas": 0.05302,
+    "median_pred": 0.02356
+   },
+   "Sport 0.75-0.97": {
+    "n": 379,
+    "median_err": -0.014499999999999999,
+    "median_abs": 0.014499999999999999,
+    "median_meas": 0.04708,
+    "median_pred": 0.03322
+   },
+   "Thin Electric 0.15-0.35": {
+    "n": 292,
+    "median_err": -0.00597,
+    "median_abs": 0.00597,
+    "median_meas": 0.009865,
+    "median_pred": 0.00292
+   },
+   "Thin Electric 0.35-0.55": {
+    "n": 271,
+    "median_err": -0.00891,
+    "median_abs": 0.00891,
+    "median_meas": 0.02307,
+    "median_pred": 0.01346
+   },
+   "Thin Electric 0.55-0.75": {
+    "n": 277,
+    "median_err": -0.006769999999999998,
+    "median_abs": 0.006769999999999998,
+    "median_meas": 0.03549,
+    "median_pred": 0.02885
+   },
+   "Thin Electric 0.75-0.97": {
+    "n": 391,
+    "median_err": -0.00016000000000000042,
+    "median_abs": 0.0023899999999999963,
+    "median_meas": 0.04106,
+    "median_pred": 0.04125
+   }
+  },
+  "H1": {
+   "all": {
+    "n": 2781,
+    "median_abs": 0.010009999999999998,
+    "median": -0.008549999999999999,
+    "p90_abs": 0.02636
+   },
+   "Slow Flyer 0.15-0.35": {
+    "n": 93,
+    "median_err": 0.0004299999999999998,
+    "median_abs": 0.0005600000000000006,
+    "median_meas": 0.00645,
+    "median_pred": 0.00777
+   },
+   "Slow Flyer 0.35-0.55": {
+    "n": 80,
+    "median_err": -0.0006349999999999993,
+    "median_abs": 0.0006349999999999993,
+    "median_meas": 0.010624999999999999,
+    "median_pred": 0.009755
+   },
+   "Slow Flyer 0.55-0.75": {
+    "n": 88,
+    "median_err": -0.00037000000000000054,
+    "median_abs": 0.00037000000000000054,
+    "median_meas": 0.01685,
+    "median_pred": 0.016495
+   },
+   "Slow Flyer 0.75-0.97": {
+    "n": 121,
+    "median_err": -0.00014999999999999736,
+    "median_abs": 0.0001799999999999996,
+    "median_meas": 0.02346,
+    "median_pred": 0.02317
+   },
+   "Sport 0.15-0.35": {
+    "n": 250,
+    "median_err": -0.035815,
+    "median_abs": 0.035815,
+    "median_meas": 0.075625,
+    "median_pred": 0.03924
+   },
+   "Sport 0.35-0.55": {
+    "n": 270,
+    "median_err": -0.021015,
+    "median_abs": 0.021015,
+    "median_meas": 0.053075,
+    "median_pred": 0.031634999999999996
+   },
+   "Sport 0.55-0.75": {
+    "n": 269,
+    "median_err": -0.015720000000000005,
+    "median_abs": 0.015720000000000005,
+    "median_meas": 0.05302,
+    "median_pred": 0.03493
+   },
+   "Sport 0.75-0.97": {
+    "n": 379,
+    "median_err": -0.010139999999999996,
+    "median_abs": 0.010139999999999996,
+    "median_meas": 0.04708,
+    "median_pred": 0.03955
+   },
+   "Thin Electric 0.15-0.35": {
+    "n": 292,
+    "median_err": 0.013895000000000001,
+    "median_abs": 0.013895000000000001,
+    "median_meas": 0.009865,
+    "median_pred": 0.024705
+   },
+   "Thin Electric 0.35-0.55": {
+    "n": 271,
+    "median_err": 0.0001899999999999992,
+    "median_abs": 0.0029700000000000004,
+    "median_meas": 0.02307,
+    "median_pred": 0.02203
+   },
+   "Thin Electric 0.55-0.75": {
+    "n": 277,
+    "median_err": -0.00879,
+    "median_abs": 0.00879,
+    "median_meas": 0.03549,
+    "median_pred": 0.02606
+   },
+   "Thin Electric 0.75-0.97": {
+    "n": 391,
+    "median_err": -0.008940000000000003,
+    "median_abs": 0.008940000000000003,
+    "median_meas": 0.04106,
+    "median_pred": 0.0326
+   }
+  },
+  "H2": {
+   "all": {
+    "n": 2781,
+    "median_abs": 0.010889999999999997,
+    "median": -0.008629999999999999,
+    "p90_abs": 0.03116
+   },
+   "Slow Flyer 0.15-0.35": {
+    "n": 93,
+    "median_err": 0.0022299999999999993,
+    "median_abs": 0.0022299999999999993,
+    "median_meas": 0.00645,
+    "median_pred": 0.00953
+   },
+   "Slow Flyer 0.35-0.55": {
+    "n": 80,
+    "median_err": -0.0004700000000000008,
+    "median_abs": 0.000514999999999999,
+    "median_meas": 0.010624999999999999,
+    "median_pred": 0.0102
+   },
+   "Slow Flyer 0.55-0.75": {
+    "n": 88,
+    "median_err": -0.00020000000000000052,
+    "median_abs": 0.000449999999999999,
+    "median_meas": 0.01685,
+    "median_pred": 0.016635
+   },
+   "Slow Flyer 0.75-0.97": {
+    "n": 121,
+    "median_err": 0.0005799999999999972,
+    "median_abs": 0.0005799999999999972,
+    "median_meas": 0.02346,
+    "median_pred": 0.02374
+   },
+   "Sport 0.15-0.35": {
+    "n": 250,
+    "median_err": -0.024210000000000002,
+    "median_abs": 0.024794999999999998,
+    "median_meas": 0.075625,
+    "median_pred": 0.050025
+   },
+   "Sport 0.35-0.55": {
+    "n": 270,
+    "median_err": -0.014759999999999999,
+    "median_abs": 0.014759999999999999,
+    "median_meas": 0.053075,
+    "median_pred": 0.037625
+   },
+   "Sport 0.55-0.75": {
+    "n": 269,
+    "median_err": -0.01122,
+    "median_abs": 0.01122,
+    "median_meas": 0.05302,
+    "median_pred": 0.04051
+   },
+   "Sport 0.75-0.97": {
+    "n": 379,
+    "median_err": -0.008170000000000004,
+    "median_abs": 0.008170000000000004,
+    "median_meas": 0.04708,
+    "median_pred": 0.04105
+   },
+   "Thin Electric 0.15-0.35": {
+    "n": 292,
+    "median_err": 0.04349,
+    "median_abs": 0.04349,
+    "median_meas": 0.009865,
+    "median_pred": 0.0543
+   },
+   "Thin Electric 0.35-0.55": {
+    "n": 271,
+    "median_err": 0.006189999999999998,
+    "median_abs": 0.006699999999999998,
+    "median_meas": 0.02307,
+    "median_pred": 0.0279
+   },
+   "Thin Electric 0.55-0.75": {
+    "n": 277,
+    "median_err": -0.01005,
+    "median_abs": 0.01005,
+    "median_meas": 0.03549,
+    "median_pred": 0.02524
+   },
+   "Thin Electric 0.75-0.97": {
+    "n": 391,
+    "median_err": -0.012660000000000005,
+    "median_abs": 0.012660000000000005,
+    "median_meas": 0.04106,
+    "median_pred": 0.02921
+   }
+  },
+  "H1p": {
+   "all": {
+    "n": 2781,
+    "median_abs": 0.007420000000000003,
+    "median": -0.0032300000000000037,
+    "p90_abs": 0.022260000000000002
+   },
+   "Slow Flyer 0.15-0.35": {
+    "n": 93,
+    "median_err": 0.0018000000000000013,
+    "median_abs": 0.0018000000000000013,
+    "median_meas": 0.00645,
+    "median_pred": 0.00896
+   },
+   "Slow Flyer 0.35-0.55": {
+    "n": 80,
+    "median_err": 0.0006200000000000003,
+    "median_abs": 0.0006200000000000003,
+    "median_meas": 0.010624999999999999,
+    "median_pred": 0.01099
+   },
+   "Slow Flyer 0.55-0.75": {
+    "n": 88,
+    "median_err": 0.0008699999999999992,
+    "median_abs": 0.0008699999999999992,
+    "median_meas": 0.01685,
+    "median_pred": 0.017755
+   },
+   "Slow Flyer 0.75-0.97": {
+    "n": 121,
+    "median_err": 0.0010500000000000023,
+    "median_abs": 0.0010500000000000023,
+    "median_meas": 0.02346,
+    "median_pred": 0.02438
+   },
+   "Sport 0.15-0.35": {
+    "n": 250,
+    "median_err": -0.0026049999999999997,
+    "median_abs": 0.00861,
+    "median_meas": 0.075625,
+    "median_pred": 0.074925
+   },
+   "Sport 0.35-0.55": {
+    "n": 270,
+    "median_err": -0.006499999999999999,
+    "median_abs": 0.00775,
+    "median_meas": 0.053075,
+    "median_pred": 0.047625
+   },
+   "Sport 0.55-0.75": {
+    "n": 269,
+    "median_err": -0.008480000000000001,
+    "median_abs": 0.008480000000000001,
+    "median_meas": 0.05302,
+    "median_pred": 0.04429
+   },
+   "Sport 0.75-0.97": {
+    "n": 379,
+    "median_err": -0.004859999999999996,
+    "median_abs": 0.005579999999999995,
+    "median_meas": 0.04708,
+    "median_pred": 0.04394
+   },
+   "Thin Electric 0.15-0.35": {
+    "n": 292,
+    "median_err": 0.03766,
+    "median_abs": 0.03766,
+    "median_meas": 0.009865,
+    "median_pred": 0.047625
+   },
+   "Thin Electric 0.35-0.55": {
+    "n": 271,
+    "median_err": 0.005970000000000003,
+    "median_abs": 0.006360000000000001,
+    "median_meas": 0.02307,
+    "median_pred": 0.02797
+   },
+   "Thin Electric 0.55-0.75": {
+    "n": 277,
+    "median_err": -0.008560000000000002,
+    "median_abs": 0.008560000000000002,
+    "median_meas": 0.03549,
+    "median_pred": 0.02663
+   },
+   "Thin Electric 0.75-0.97": {
+    "n": 391,
+    "median_err": -0.009099999999999997,
+    "median_abs": 0.009099999999999997,
+    "median_meas": 0.04106,
+    "median_pred": 0.03245
+   }
+  },
+  "H2p": {
+   "all": {
+    "n": 2781,
+    "median_abs": 0.00517,
+    "median": -0.0014100000000000015,
+    "p90_abs": 0.0233
+   },
+   "Slow Flyer 0.15-0.35": {
+    "n": 93,
+    "median_err": 0.0036799999999999992,
+    "median_abs": 0.0036799999999999992,
+    "median_meas": 0.00645,
+    "median_pred": 0.01087
+   },
+   "Slow Flyer 0.35-0.55": {
+    "n": 80,
+    "median_err": 0.0007949999999999997,
+    "median_abs": 0.0007949999999999997,
+    "median_meas": 0.010624999999999999,
+    "median_pred": 0.011474999999999999
+   },
+   "Slow Flyer 0.55-0.75": {
+    "n": 88,
+    "median_err": 0.0010849999999999992,
+    "median_abs": 0.0010849999999999992,
+    "median_meas": 0.01685,
+    "median_pred": 0.017910000000000002
+   },
+   "Slow Flyer 0.75-0.97": {
+    "n": 121,
+    "median_err": 0.0018700000000000019,
+    "median_abs": 0.0018700000000000019,
+    "median_meas": 0.02346,
+    "median_pred": 0.02494
+   },
+   "Sport 0.15-0.35": {
+    "n": 250,
+    "median_err": 0.000789999999999999,
+    "median_abs": 0.003370000000000005,
+    "median_meas": 0.075625,
+    "median_pred": 0.07756
+   },
+   "Sport 0.35-0.55": {
+    "n": 270,
+    "median_err": -0.0019950000000000002,
+    "median_abs": 0.003834999999999998,
+    "median_meas": 0.053075,
+    "median_pred": 0.0524
+   },
+   "Sport 0.55-0.75": {
+    "n": 269,
+    "median_err": -0.004389999999999998,
+    "median_abs": 0.004389999999999998,
+    "median_meas": 0.05302,
+    "median_pred": 0.04902
+   },
+   "Sport 0.75-0.97": {
+    "n": 379,
+    "median_err": -0.0032200000000000006,
+    "median_abs": 0.00417,
+    "median_meas": 0.04708,
+    "median_pred": 0.04605
+   },
+   "Thin Electric 0.15-0.35": {
+    "n": 292,
+    "median_err": 0.037425,
+    "median_abs": 0.037425,
+    "median_meas": 0.009865,
+    "median_pred": 0.048845
+   },
+   "Thin Electric 0.35-0.55": {
+    "n": 271,
+    "median_err": 0.009990000000000002,
+    "median_abs": 0.010150000000000003,
+    "median_meas": 0.02307,
+    "median_pred": 0.03223
+   },
+   "Thin Electric 0.55-0.75": {
+    "n": 277,
+    "median_err": -0.009460000000000003,
+    "median_abs": 0.009460000000000003,
+    "median_meas": 0.03549,
+    "median_pred": 0.02629
+   },
+   "Thin Electric 0.75-0.97": {
+    "n": 391,
+    "median_err": -0.012770000000000004,
+    "median_abs": 0.012770000000000004,
+    "median_meas": 0.04106,
+    "median_pred": 0.02909
+   }
+  },
+  "area_ratio": {
+   "median_meas": 0.7529,
+   "median_pred": 0.6863,
+   "median_abs_diff": 0.0746,
+   "p90_abs_diff": 0.23909999999999998,
+   "by_series": {
+    "Slow Flyer": {
+     "meas": 0.76415,
+     "pred": 0.6432
+    },
+    "Sport": {
+     "meas": 0.7491,
+     "pred": 0.6913
+    },
+    "Thin Electric": {
+     "meas": 0.7568,
+     "pred": 0.6829
+    }
+   }
+  },
+  "chord_line_minus_twist_deg_H1": {
+   "Slow Flyer 0.15-0.35": {
+    "median": 0.0808,
+    "max": 0.1606
+   },
+   "Slow Flyer 0.35-0.55": {
+    "median": 0.0808,
+    "max": 0.0808
+   },
+   "Slow Flyer 0.55-0.75": {
+    "median": 0.0808,
+    "max": 0.0808
+   },
+   "Slow Flyer 0.75-0.97": {
+    "median": 0.0808,
+    "max": 0.0808
+   },
+   "Sport 0.15-0.35": {
+    "median": 2.2071,
+    "max": 5.2385
+   },
+   "Sport 0.35-0.55": {
+    "median": 0.8983000000000001,
+    "max": 2.6718
+   },
+   "Sport 0.55-0.75": {
+    "median": 0.4761,
+    "max": 1.3659
+   },
+   "Sport 0.75-0.97": {
+    "median": 0.342,
+    "max": 0.8103
+   },
+   "Thin Electric 0.15-0.35": {
+    "median": 1.2643499999999999,
+    "max": 6.9338
+   },
+   "Thin Electric 0.35-0.55": {
+    "median": 0.4165,
+    "max": 0.7964
+   },
+   "Thin Electric 0.55-0.75": {
+    "median": 0.0714,
+    "max": 0.4304
+   },
+   "Thin Electric 0.75-0.97": {
+    "median": 0.0618,
+    "max": 0.3953
+   }
+  }
+ },
+ "prather_minus_lete_deg": {
+  "Slow Flyer": {
+   "0.15-0.35": -1.0548931598131652,
+   "0.35-0.55": 0.11971115275690991,
+   "0.55-0.75": 0.14453685989410126,
+   "0.75-0.97": 0.20365349276947953
+  },
+  "Sport": {
+   "0.15-0.35": -10.215446795503297,
+   "0.35-0.55": -2.153251631204645,
+   "0.55-0.75": -1.2177788015845223,
+   "0.75-0.97": -1.189582456089532
+  },
+  "Thin Electric": {
+   "0.15-0.35": -2.3259995776659697,
+   "0.35-0.55": -0.8107992891419151,
+   "0.55-0.75": -0.8027680865606257,
+   "0.75-0.97": -0.829278355295811
+  }
+ }
+}

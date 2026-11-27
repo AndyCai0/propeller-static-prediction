@@ -1,0 +1,12 @@
+{
+ "e63": {
+  "rows_compared": 2576,
+  "rows_different": 0,
+  "prev_file": "polar_table.csv"
+ },
+ "clarky": {
+  "rows_compared": 2576,
+  "rows_different": 0,
+  "prev_file": "polar_table.csv"
+ }
+}

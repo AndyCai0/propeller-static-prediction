@@ -1,0 +1,11 @@
+CDmax 1.2  J 0.07323
+CDmax 2.0  J 0.02990
+CDmax 2.5  J 0.02147
+CDmax 3.0  J 0.02141
+CDmax 4.0  J 0.03630
+CDmax 6.0  J 0.09259
+FULL J 0.02148
+no snel J 0.04920
+no viterna J 0.02765
+no re_clmax J 0.02705
+snel r<=0.85 J 0.02147

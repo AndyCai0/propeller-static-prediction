@@ -1,0 +1,23 @@
+P_all 76 支 / 1167 行；P_int 31 支 / 513 行
+P_all 按系列: {"apce": 34, "apcsf": 11, "apcsp": 31}
+P_int 按系列: {"apce": 12, "apcsf": 7, "apcsp": 12}
+P_all: 尺寸格 62 个，折载 [16, 15, 15, 15, 15]，与 G15 folds.csv 重叠 {'n_common_with_g15_folds': 31, 'n_same_fold_index': 6}
+P_all S: CT 6.008% | CQ 10.419%
+P_all S+sigma_PE0: CT 6.048% | CQ 9.319% | ΔCT -0.643 pp (p=0.03601, 39/37) | ΔCQ -1.426 pp (p=0.01102, 46/30)
+P_all S+cR_PE0: CT 5.162% | CQ 6.583% | ΔCT -1.496 pp (p=0.006774, 46/30) | ΔCQ -3.637 pp (p=2.939e-05, 55/21)
+P_all S+sigma_PE0+cR_PE0: CT 5.119% | CQ 6.699% | ΔCT -1.748 pp (p=0.006264, 45/31) | ΔCQ -3.779 pp (p=7.156e-05, 53/23)
+P_int: 尺寸格 25 个，折载 [7, 6, 6, 6, 6]，与 G15 folds.csv 重叠 {'n_common_with_g15_folds': 31, 'n_same_fold_index': 8}
+P_int S: CT 9.175% | CQ 12.376%
+P_int S+sigma_PE0: CT 6.789% | CQ 10.555% | ΔCT -2.818 pp (p=0.03936, 20/11) | ΔCQ -0.631 pp (p=0.2724, 18/13)
+P_int S+cR_PE0: CT 2.346% | CQ 6.979% | ΔCT -5.134 pp (p=0.0002153, 24/7) | ΔCQ -6.128 pp (p=0.002158, 21/10)
+P_int S+sigma_PE0+cR_PE0: CT 3.080% | CQ 6.667% | ΔCT -5.925 pp (p=0.0004532, 22/9) | ΔCQ -6.869 pp (p=0.001156, 23/8)
+P_int S+sigma_meas: CT 6.911% | CQ 10.888% | ΔCT -3.489 pp (p=0.02744, 19/12) | ΔCQ -1.326 pp (p=0.2395, 16/15)
+P_int S+cR_meas: CT 3.135% | CQ 7.477% | ΔCT -5.169 pp (p=0.0001451, 24/7) | ΔCQ -7.241 pp (p=0.001588, 23/8)
+P3 ct: gain_meas +2.264 pp, gain_pe0 +2.386 pp, ratio 1.0539274432692296
+P3 cq: gain_meas +1.487 pp, gain_pe0 +1.820 pp, ratio 1.2238736764469458
+r3 P_all ct: 安慰剂 10 种子中位 |%err| 范围 [5.323, 6.707]（基线 S 6.008）；真 σ_PE0 6.048 低于安慰剂最小值: False；真 cR_PE0 5.162: True
+r3 P_all cq: 安慰剂 10 种子中位 |%err| 范围 [10.203, 11.004]（基线 S 10.419）；真 σ_PE0 9.319 低于安慰剂最小值: True；真 cR_PE0 6.583: True
+r3 P_int ct: 安慰剂 10 种子中位 |%err| 范围 [6.152, 11.513]（基线 S 9.175）；真 σ_PE0 6.789 低于安慰剂最小值: False；真 cR_PE0 2.346: True
+r3 P_int cq: 安慰剂 10 种子中位 |%err| 范围 [10.256, 14.207]（基线 S 12.376）；真 σ_PE0 10.555 低于安慰剂最小值: False；真 cR_PE0 6.979: True
+P2 ct: {'lower_than_S': False, 'wilcoxon_p_lt_0.05': True, 'below_placebo_min': False, 'pass': False}
+P2 cq: {'lower_than_S': True, 'wilcoxon_p_lt_0.05': True, 'below_placebo_min': True, 'pass': True}

@@ -1,0 +1,41 @@
+{
+ "n_common": 2719,
+ "agree_ok": 2719,
+ "agree_ok_frac": 1.0,
+ "agree_reason": 2719,
+ "same_n_markers": 2719,
+ "n_rms_both": 2398,
+ "rms_identical": 1623,
+ "rms_absdiff": {
+  "median": 0.0,
+  "p90": 4.440892098500626e-16,
+  "p99": 2.6254554086336057e-14,
+  "max": 2.2737367544323206e-13
+ },
+ "swift_ok": 2006,
+ "python_ok": 2006,
+ "swift_constants": {
+  "downscale": 2,
+  "full_subpix_win": 5,
+  "inset_mm": 0.22,
+  "max_rms_px": 4,
+  "min_markers": 4,
+  "name": "board_gate_v1",
+  "small_subpix_win": 3,
+  "subpix_eps": 0.1,
+  "subpix_max_iter": 30
+ },
+ "python_constants": {
+  "name": "board_gate_v1",
+  "downscale": 2,
+  "small_subpix_win": 3,
+  "full_subpix_win": 5,
+  "subpix_max_iter": 30,
+  "subpix_eps": 0.1,
+  "inset_mm": 0.22,
+  "max_rms_px": 4.0,
+  "min_markers": 4
+ },
+ "disagree": [],
+ "constants_equal": true
+}

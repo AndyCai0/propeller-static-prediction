@@ -1,0 +1,54 @@
+{
+ "S": {
+  "cq": {
+   "median_over_props": 10.74659137163275
+  },
+  "ct": {
+   "median_over_props": 5.979782678667285
+  }
+ },
+ "S+cR_PE0": {
+  "cq": {
+   "losses": 24,
+   "median_over_props": 6.221610721208114,
+   "paired_diff_median_pp": -4.0068380061628766,
+   "wilcoxon_p": 4.8400870626843555e-06,
+   "wins": 52
+  },
+  "ct": {
+   "losses": 28,
+   "median_over_props": 5.196327393465953,
+   "paired_diff_median_pp": -1.3953774787493933,
+   "wilcoxon_p": 0.007787211498142613,
+   "wins": 48
+  }
+ },
+ "S+sigma_PE0": {
+  "cq": {
+   "losses": 30,
+   "median_over_props": 9.736781558188554,
+   "paired_diff_median_pp": -1.3991746030662782,
+   "wilcoxon_p": 0.011518961734187686,
+   "wins": 46
+  },
+  "ct": {
+   "losses": 36,
+   "median_over_props": 6.025507322824753,
+   "paired_diff_median_pp": -0.3207793347875103,
+   "wilcoxon_p": 0.06234320027307049,
+   "wins": 40
+  }
+ },
+ "fold_loads": [
+  8,
+  8,
+  8,
+  8,
+  8,
+  8,
+  7,
+  7,
+  7,
+  7
+ ]
+}

@@ -1,0 +1,618 @@
+[
+  {
+    "name": "第一版（a、e 开；阻力随雷诺数变）",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": false,
+      "stall_delay": false,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.0767276583121534,
+        "mean": 0.0923746302587776,
+        "p10": 0.02943603236998146,
+        "p50": 0.0767276583121534,
+        "p90": 0.1669792455339764,
+        "bias_median": -0.005623752125964169,
+        "bias_mean": 0.003866258243473542,
+        "n_within_10pct": 49,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.12283291795687656,
+        "mean": 0.1416091577382842,
+        "p10": 0.0634247748825777,
+        "p50": 0.12283291795687656,
+        "p90": 0.23633540074027137,
+        "bias_median": 0.100628278363246,
+        "bias_mean": 0.09413633400592046,
+        "n_within_10pct": 27,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 − (a) 切向诱导",
+    "options": {
+      "tangential": false,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": false,
+      "stall_delay": false,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.11730905712047389,
+        "mean": 0.13042162567319926,
+        "p10": 0.048082705767109477,
+        "p50": 0.11730905712047389,
+        "p90": 0.23290297906068988,
+        "bias_median": 0.10953267740235953,
+        "bias_mean": 0.09950814635435967,
+        "n_within_10pct": 34,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.19758821484437622,
+        "mean": 0.1972502725602877,
+        "p10": 0.0524273783350364,
+        "p50": 0.19758821484437622,
+        "p90": 0.3366702785652953,
+        "bias_median": 0.19758821484437622,
+        "bias_mean": 0.18776164679973856,
+        "n_within_10pct": 18,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 − (e) 毂损失",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": false,
+      "viterna": false,
+      "stall_delay": false,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.07672719840420439,
+        "mean": 0.09239298795032681,
+        "p10": 0.029436633224879976,
+        "p50": 0.07672719840420439,
+        "p90": 0.16702104410014854,
+        "bias_median": -0.00559332332181604,
+        "bias_mean": 0.00389457770048579,
+        "n_within_10pct": 49,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.1228329082044828,
+        "mean": 0.1416174370574347,
+        "p10": 0.06342511708622048,
+        "p50": 0.1228329082044828,
+        "p90": 0.2363558933134528,
+        "bias_median": 0.1006392594785868,
+        "bias_mean": 0.0941484119090999,
+        "n_within_10pct": 27,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 − 阻力的雷诺数修正（REexp = 0）",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": false,
+      "stall_delay": false,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": 0.0,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.07890688472536045,
+        "mean": 0.09757183325492297,
+        "p10": 0.034018528669336585,
+        "p50": 0.07890688472536045,
+        "p90": 0.1714191741720626,
+        "bias_median": 0.01112598416145991,
+        "bias_mean": 0.01563759978479487,
+        "n_within_10pct": 48,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.09402476328095,
+        "mean": 0.09989742627127031,
+        "p10": 0.03170942079817314,
+        "p50": 0.09402476328095,
+        "p90": 0.18295124269880203,
+        "bias_median": 0.028398998691452026,
+        "bias_mean": 0.012932666688479045,
+        "n_within_10pct": 41,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 + (b) Viterna",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": true,
+      "stall_delay": false,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.15834541620531745,
+        "mean": 0.16644814302205227,
+        "p10": 0.05402280748379834,
+        "p50": 0.15834541620531745,
+        "p90": 0.28204524317259416,
+        "bias_median": -0.1367918827483407,
+        "bias_mean": -0.1131079429538914,
+        "n_within_10pct": 18,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.11786411965291244,
+        "mean": 0.14190398452887534,
+        "p10": 0.05723193660923811,
+        "p50": 0.11786411965291244,
+        "p90": 0.24049524944358183,
+        "bias_median": -0.04227553948173343,
+        "bias_mean": -0.03043373342401706,
+        "n_within_10pct": 31,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 + (c) Snel 失速延迟",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": false,
+      "stall_delay": true,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.1185993864672419,
+        "mean": 0.13865587137729193,
+        "p10": 0.05330772073218338,
+        "p50": 0.1185993864672419,
+        "p90": 0.24622699339758555,
+        "bias_median": 0.1185993864672419,
+        "bias_mean": 0.11077677582553931,
+        "n_within_10pct": 34,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.16557802643211555,
+        "mean": 0.16982637457349054,
+        "p10": 0.045799359153373666,
+        "p50": 0.16557802643211555,
+        "p90": 0.29798717506373146,
+        "bias_median": 0.16557802643211555,
+        "bias_mean": 0.1534440678221606,
+        "n_within_10pct": 22,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第一版 + (d) CLmax 随雷诺数",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": false,
+      "stall_delay": false,
+      "re_clmax": true,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.08563012906705755,
+        "mean": 0.09647474281206994,
+        "p10": 0.02682326917729822,
+        "p50": 0.08563012906705755,
+        "p90": 0.17450974509783898,
+        "bias_median": -0.04476415419848796,
+        "bias_mean": -0.03518953271639587,
+        "n_within_10pct": 44,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.12098569714192037,
+        "mean": 0.12921479032358726,
+        "p10": 0.05111122213598145,
+        "p50": 0.12098569714192037,
+        "p90": 0.2291570201693524,
+        "bias_median": 0.06658375891735949,
+        "bias_mean": 0.060830480640515994,
+        "n_within_10pct": 31,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.92484375
+    }
+  },
+  {
+    "name": "第一版 + (b)(c)",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": true,
+      "stall_delay": true,
+      "re_clmax": false,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.08238335784389955,
+        "mean": 0.09948720847016826,
+        "p10": 0.033660270096122755,
+        "p50": 0.08238335784389955,
+        "p90": 0.18033577300876563,
+        "bias_median": 0.03482536250215365,
+        "bias_mean": 0.035325259378266555,
+        "n_within_10pct": 51,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.10697538864123553,
+        "mean": 0.12568423429766093,
+        "p10": 0.04411254879553873,
+        "p50": 0.10697538864123553,
+        "p90": 0.20902603187242952,
+        "bias_median": 0.045537681717109466,
+        "bias_mean": 0.047534315685718156,
+        "n_within_10pct": 34,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.7946428571428572
+    }
+  },
+  {
+    "name": "第二版全部（b、c、d 开），不标定",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": true,
+      "stall_delay": true,
+      "re_clmax": true,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.07169523288167237,
+        "mean": 0.08600312343594094,
+        "p10": 0.015492500466638429,
+        "p50": 0.07169523288167237,
+        "p90": 0.17467574248989465,
+        "bias_median": -0.005171254477627254,
+        "bias_mean": 0.004163883539784771,
+        "n_within_10pct": 51,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.09513329258793722,
+        "mean": 0.11741196679081425,
+        "p10": 0.03394417333989305,
+        "p50": 0.09513329258793722,
+        "p90": 0.21096593295819488,
+        "bias_median": 0.02855633648048749,
+        "bias_mean": 0.021681224035666368,
+        "n_within_10pct": 39,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.9240625
+    }
+  },
+  {
+    "name": "第二版全部 − (a) 切向诱导",
+    "options": {
+      "tangential": false,
+      "tip_loss": true,
+      "hub_loss": true,
+      "viterna": true,
+      "stall_delay": true,
+      "re_clmax": true,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.12447059335261618,
+        "mean": 0.13581516200848132,
+        "p10": 0.0330907222115469,
+        "p50": 0.12447059335261618,
+        "p90": 0.2589372830442912,
+        "bias_median": 0.11582114158664544,
+        "bias_mean": 0.11347946802180826,
+        "n_within_10pct": 34,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.11276008174828855,
+        "mean": 0.14164129140204837,
+        "p10": 0.03229406234198227,
+        "p50": 0.11276008174828855,
+        "p90": 0.2797438797114945,
+        "bias_median": 0.10526242793470242,
+        "bias_mean": 0.11417026143340864,
+        "n_within_10pct": 32,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.92171875
+    }
+  },
+  {
+    "name": "第二版全部 − (e) 毂损失",
+    "options": {
+      "tangential": true,
+      "tip_loss": true,
+      "hub_loss": false,
+      "viterna": true,
+      "stall_delay": true,
+      "re_clmax": true,
+      "delay_rmax": 1.0,
+      "n_inner": 3
+    },
+    "polar": {
+      "CL0": 0.5,
+      "CL_a": 5.8,
+      "CLmin": -0.3,
+      "CLmax": 1.2,
+      "CD0": 0.028,
+      "CD2u": 0.05,
+      "CD2l": 0.02,
+      "CLCD0": 0.5,
+      "REref": 70000.0,
+      "REexp": -0.7,
+      "CDmax": 2.0,
+      "snel_a": 3.0,
+      "snel_n": 2.0,
+      "clmax_re_k": 0.1,
+      "clmax_floor": 0.6,
+      "clmax_ceil": 2.0
+    },
+    "summary": {
+      "CT": {
+        "median": 0.07181987870817985,
+        "mean": 0.08607333025654645,
+        "p10": 0.015528880166764632,
+        "p50": 0.07181987870817985,
+        "p90": 0.174803327567715,
+        "bias_median": -0.004879526764673028,
+        "bias_mean": 0.004382657367247885,
+        "n_within_10pct": 51,
+        "n": 76
+      },
+      "CQ": {
+        "median": 0.09517240528114482,
+        "mean": 0.11741159295174215,
+        "p10": 0.03393953597655114,
+        "p50": 0.09517240528114482,
+        "p90": 0.21094660021492478,
+        "bias_median": 0.02859686097213696,
+        "bias_mean": 0.02174031279924154,
+        "n_within_10pct": 39,
+        "n": 76
+      },
+      "stalled_fraction_median": 0.9240625
+    }
+  }
+]

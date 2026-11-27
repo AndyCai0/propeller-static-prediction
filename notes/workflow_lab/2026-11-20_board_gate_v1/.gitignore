@@ -1,0 +1,7 @@
+py_v1_*.json
+swift_v1_*.json
+*.log
+*.out
+regress_s0923a/
+v1_s0923a/
+replay/

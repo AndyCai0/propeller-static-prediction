@@ -1,0 +1,19 @@
+{
+ "v2_P": {
+  "n_diff": 0,
+  "diffs": [],
+  "within_slope_median": 0.06930046529874412,
+  "within_slope_median_rpm_trend_json": 0.06930033515691851,
+  "within_scatter_median": 0.017262327816083486,
+  "within_scatter_median_rpm_trend_json": 0.017262327816083486
+ },
+ "q_P": {
+  "n_diff": 0,
+  "diffs": [],
+  "within_slope_median": 0.10820231526430754,
+  "within_slope_median_within_prop_json": 0.10820150054884867,
+  "within_scatter_median": 0.015854256189165757,
+  "within_scatter_median_within_prop_json": 0.015854256189165757
+ },
+ "n_diff_total": 0
+}
